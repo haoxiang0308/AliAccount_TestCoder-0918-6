@@ -1,1 +1,34 @@
-(empty)
+```
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#Haskell specific
+*.hi
+*.o
+*.dyn_o
+*.so
+*.dll
+*.dylib
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+*.gcda
+*.gcno
+*.tix
+*.mix
+*.hi-boot
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
+
+#Backup files
+*~
+\#*\#
+```
