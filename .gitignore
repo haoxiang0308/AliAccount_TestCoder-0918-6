@@ -1,10 +1,24 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+ebin/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Configuration files that might contain sensitive data
-*config*.json
-server_config_*.json
 ```
