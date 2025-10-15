@@ -1,4 +1,7 @@
 ```
-# Configuration files
-*.hcl
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+task_parallel_example
 ```
