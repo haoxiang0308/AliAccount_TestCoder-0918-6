@@ -1,26 +1,27 @@
 ```
-# PHP related
-*.php~
-*.php.bak
-*.log
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+_build/
 
-# Temporary files
-*.tmp
-*.temp
-*.swp
-*~
+# Dependencies
+.rebar3/
+_erl_types/
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
