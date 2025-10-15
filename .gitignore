@@ -1,5 +1,16 @@
-(button-style-7492.css is a source file, not a build artifact or dependency, so no ignores needed)
+```
+# Compiled and build artifacts
+*.pl~
 
-```css
+# Logs and temp files
+*.tmp
+*.log
 
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
