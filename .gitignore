@@ -1,27 +1,19 @@
 ```
-# Dependencies
-node_modules/
+# PowerShell session files
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
 
-# Package lock file
-package-lock.json
-
-# Build outputs (from node_modules)
-node_modules/**/*.js.map
-node_modules/**/*.d.ts
-node_modules/**/*.d.ts.map
-
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# Logs
-*.log
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -30,27 +22,4 @@ node_modules/**/*.d.ts.map
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Python cache (if any Python files exist in the project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts from common tools
-dist/
-build/
-target/
-.nyc_output/
-.mypy_cache/
-.pytest_cache/
-.cargo/
-zig-cache/
-zig-out/
-julia-*/
 ```
