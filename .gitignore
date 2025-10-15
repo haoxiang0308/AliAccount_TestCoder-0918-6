@@ -1,1 +1,3 @@
-Nothing should be ignored in this case. The added file 'Get-CurrentDateTime.ps1' is a PowerShell script file, which is a source code file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+(check_disk.sh is a shell script file, which is source code and should not be ignored)
+
+(empty — output nothing)
