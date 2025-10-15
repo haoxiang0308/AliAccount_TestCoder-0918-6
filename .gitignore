@@ -1,1 +1,31 @@
-Nothing should be ignored in this case. The added file `greeting_module.ex` is a source code file (Elixir module) and there are no build artifacts, dependencies, or temporary files in the changes list that would warrant adding ignore rules.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
