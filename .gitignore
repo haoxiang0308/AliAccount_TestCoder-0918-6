@@ -1,25 +1,46 @@
 ```
-# Compiled files
-*.class
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.cpp
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.c
+*.thrift.cs
+*.thrift.perl
+*.thrift.go
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.rs
+*.thrift.swift
+*.thrift.ts
 
-# Dependencies
+# Build artifacts and dependencies
+build/
+dist/
 target/
-lib/
-deps/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
 
-# Editor/IDE
+# Editor and system files
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs
 *.log
-
-# Temp files
 *.tmp
+.DS_Store
+Thumbs.db
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
