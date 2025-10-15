@@ -1,3 +1,25 @@
-(focus-input-directive.vue is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+*.o
+*.obj
 
-(empty - output nothing)
+# Dependencies
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
