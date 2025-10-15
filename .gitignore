@@ -1,10 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files that might contain sensitive data
-*config*.json
-server_config_*.json
-```
+Nothing should be ignored in this case. The added file 'Get-CurrentDateTime.ps1' is a PowerShell script file, which is a source code file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
