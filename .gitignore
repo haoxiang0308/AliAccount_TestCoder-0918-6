@@ -1,34 +1,3 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+(script_f06f1dde410b7eb8.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Test and coverage
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-```
+(empty)
