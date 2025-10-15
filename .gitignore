@@ -1,24 +1,15 @@
 ```
-# Dependencies
-node_modules/
-
-# Logs
+# LaTeX build artifacts
+*.aux
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor
-.vscode/
-.idea/
-
-# Build artifacts
-dist/
-build/
-*.js.map
-
-# Package manager
-package-lock.json
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
