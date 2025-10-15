@@ -1,1 +1,47 @@
-Nothing should be ignored in this case. The added file 'Get-CurrentDateTime.ps1' is a PowerShell script file, which is a source code file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.pyd
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
+```
