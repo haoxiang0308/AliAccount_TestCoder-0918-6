@@ -1,17 +1,5 @@
-```
-# Puppet-related compiled files
-*.pp_compiled
-*.ppc
+(date-format.pipe.ts is a source file, so no ignores needed)
 
-# Temporary files
-*.tmp
-*.temp
+```ts
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
 ```
