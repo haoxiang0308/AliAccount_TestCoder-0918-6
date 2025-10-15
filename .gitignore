@@ -1,13 +1,19 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Docker-related
+Dockerfile_*
+*.dockerfile
 
-# Environment and temporary files
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-*.tmp
-*.log
+*.env.*
 
 # Editor/IDE files
 .vscode/
@@ -15,20 +21,31 @@
 *.swp
 *.swo
 
-# Dependencies and build artifacts
-node_modules/
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Build artifacts
 dist/
 build/
 target/
-.venv/
-venv/
-.env
-.env.local
-.env.*
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # System files
 .DS_Store
