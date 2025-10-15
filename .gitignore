@@ -1,5 +1,29 @@
-(person_5f2c8b4a.rb is a source code file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
-```ruby
+# Dependencies
+*.mat
+*.fig
+*.log
 
+# Editor/IDE files
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# MATLAB specific
+*.fig
+*.mat
+*.log
 ```
