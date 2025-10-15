@@ -1,56 +1,42 @@
-```
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
 # Dependencies
-node_modules/
+target/
+Cargo.lock
 
-# Package lock file
-package-lock.json
-
-# Build outputs (from node_modules)
-node_modules/**/*.js.map
-node_modules/**/*.d.ts
-node_modules/**/*.d.ts.map
-
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
-# Python cache (if any Python files exist in the project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts from common tools
-dist/
-build/
-target/
-.nyc_output/
-.mypy_cache/
-.pytest_cache/
-.cargo/
-zig-cache/
-zig-out/
-julia-*/
+# Rust-specific
+**/deps/
+**/examples/
+**/incremental/
+**/target/
+Cargo.lock
 ```
