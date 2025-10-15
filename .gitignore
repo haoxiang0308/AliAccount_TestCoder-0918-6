@@ -1,1 +1,5 @@
-Nothing should be ignored since the added file is a VBA source file (.bas) which is source code that should be tracked in version control.
+```
+# Backup and timestamped files
+*2025-*.yml
+docker-compose_*.yml
+```
