@@ -1,1 +1,1 @@
-(empty)
+Nothing should be ignored in this case, as only a single source code file (`hello_zig.zig`) was added and there are no build artifacts, dependencies, or temporary files in the changes.
