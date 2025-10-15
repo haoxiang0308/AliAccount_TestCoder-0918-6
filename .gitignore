@@ -1,10 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files that might contain sensitive data
-*config*.json
-server_config_*.json
-```
+Nothing should be ignored since the added file is a source code file (.vba) and there are no build artifacts, dependencies, or temporary files in the changes.
