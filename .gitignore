@@ -1,26 +1,17 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-target/
-lib/
-deps/
-
-# Editor/IDE
-.vscode/
-.idea/
+# Temp files
+*.tmp
 *.swp
 *.swo
 
-# Logs
-*.log
+# Go build artifacts
+*.o
+*.a
+*.so
+*.exe
+*.out
+*.obj
 
-# Temp files
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+# Temp file from the change list
+tmp.mvnrHIz7S.go
 ```
