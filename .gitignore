@@ -1,9 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
-
-# XML files (if they are temporary/generated)
-*.xml
-```
+Nothing to output - the change list contains only a single source code file (.kt) with no build artifacts, dependencies, or temporary files that need to be ignored.
