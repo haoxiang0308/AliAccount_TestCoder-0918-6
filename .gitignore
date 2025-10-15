@@ -1,42 +1,9 @@
-```crystal
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-*.out
-
-# Dependencies
-lib/
-deps/
-.crystal/
-.sass-cache/
-
-# Logs and temp files
-*.log
+```
+# Temporary files
 *.tmp
-*.swp
+*.mk
+tmp.*
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build and distribution
-build/
-dist/
-target/
-pkg/
-
-# Cache directories
-.cache/
-.tmp/
+# Logs
+*.log
 ```
