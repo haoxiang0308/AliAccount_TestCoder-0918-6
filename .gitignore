@@ -1,3 +1,56 @@
-(check_disk.sh is a shell script file, which is source code and should not be ignored)
+```
+# Dependencies
+node_modules/
 
-(empty — output nothing)
+# Package lock file
+package-lock.json
+
+# Build outputs (from node_modules)
+node_modules/**/*.js.map
+node_modules/**/*.d.ts
+node_modules/**/*.d.ts.map
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Python cache (if any Python files exist in the project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts from common tools
+dist/
+build/
+target/
+.nyc_output/
+.mypy_cache/
+.pytest_cache/
+.cargo/
+zig-cache/
+zig-out/
+julia-*/
+```
