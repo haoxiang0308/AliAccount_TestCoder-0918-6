@@ -1,10 +1,32 @@
 ```
-# Environment files
+# iOS build artifacts
+*.swiftmodule
+*.swiftdoc
+*.dSYM/
+build/
+DerivedData/
+
+# Dependencies
+Pods/
+Carthage/
+.xcworkspace/
+xcuserdata/
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Configuration files that might contain sensitive data
-*config*.json
-server_config_*.json
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
