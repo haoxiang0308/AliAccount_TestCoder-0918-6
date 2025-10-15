@@ -1,1 +1,25 @@
-(empty)
+```
+# Compiled and build artifacts
+*.fsi
+*.fsx~
+*.fs~
+*.tmp
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated files
+processed_numbers_*.txt
+```
