@@ -1,17 +1,5 @@
-```
-# Dependencies
-node_modules/
+(button-style-7492.css is a source file, not a build artifact or dependency, so no ignores needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```css
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.
 ```
