@@ -1,39 +1,27 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Zig build artifacts
+zig-*/
 
-# Dependencies
-vendor/
-*.mod
-*.sum
+# Build files
+build/
+dist/
+*.zig.cache/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Compressed files
+*.tar
+*.gz
+*.zip
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Build and distribution
-bin/
-target/
-dist/
-build/
+# Logs
+*.log
 
-# Go specific
-*.test
-*.prof
+# System files
+.DS_Store
+Thumbs.db
 ```
