@@ -1,15 +1,19 @@
 {
-  "name": "workspace",
+  "name": "hello-gcf",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "A simple Google Cloud Function",
+  "main": "function_1760533351661.js",
   "scripts": {
+    "start": "node function_1760533351661.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
-    "express": "^5.1.0"
+    "@google-cloud/functions-framework": "^3.0.0"
+  },
+  "engines": {
+    "node": "18"
   }
 }

@@ -2,23 +2,16 @@
 # Dependencies
 node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor
+# Editors
 .vscode/
 .idea/
 
-# Build artifacts
-dist/
-build/
-*.js.map
-
-# Package manager
-package-lock.json
+# Environment
+.env
+.env.
 ```
