@@ -1,32 +1,34 @@
 ```
-# iOS build artifacts
-*.swiftmodule
-*.swiftdoc
-*.dSYM/
-build/
-DerivedData/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
-Pods/
-Carthage/
-.xcworkspace/
-xcuserdata/
-
-# Environment
-.env
-.env.local
-.env.
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Test and coverage
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
