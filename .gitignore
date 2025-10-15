@@ -1,41 +1,24 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-
 # Dependencies
-.venv/
-venv/
 node_modules/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor
 .vscode/
 .idea/
 
-# Build directories
-build/
+# Build artifacts
 dist/
-target/
+build/
+*.js.map
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Java specific
-*.jar
-*.war
-*.ear
+# Package manager
+package-lock.json
 ```
