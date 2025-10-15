@@ -1,1 +1,40 @@
-Nothing should be ignored based on the provided file changes. The added file `config_12345.toml` is a configuration file that should be tracked in version control.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+*.xdv
+*.run.xml
+*.bcf
+*.synctex
+*.synctex(busy)
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+```
