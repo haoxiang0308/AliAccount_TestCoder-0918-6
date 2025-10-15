@@ -1,1 +1,28 @@
-(empty)
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.julia-*/ 
+deps/
+test/
+docs/build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia/config/
+.julia/logs/
+
+# Julia-specific
+Manifest.toml
+Project.toml
+.julia/environments/
+```
