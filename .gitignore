@@ -1,56 +1,23 @@
 ```
-# Dependencies
-node_modules/
+# Puppet related
+*.pp.bak
+*.rb.bak
 
-# Package lock file
-package-lock.json
-
-# Build outputs (from node_modules)
-node_modules/**/*.js.map
-node_modules/**/*.d.ts
-node_modules/**/*.d.ts.map
-
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Common system files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
 
-# Environment
-.env
-.env.local
-.env.*
+# Temporary files
+*.tmp
+*.temp
+*~
+```
 
-# Editors
-.vscode/
-.idea/
+Wait, let me reconsider. The only file added is `apache_install.pp` which is a Puppet manifest file. This is a source code file that should not be ignored. There are no build artifacts, dependency directories, or temporary files in the changes. The file is a legitimate configuration management file that should be tracked in version control.
 
-# OS generated files
-.DS_Store
-Thumbs.db
+```
 
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Python cache (if any Python files exist in the project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts from common tools
-dist/
-build/
-target/
-.nyc_output/
-.mypy_cache/
-.pytest_cache/
-.cargo/
-zig-cache/
-zig-out/
-julia-*/
 ```
