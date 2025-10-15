@@ -1,43 +1,48 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-lib/
-vendor/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Build directories
-build/
-dist/
-target/
-out/
+# Editors
+.vscode/
+.idea/
 
-# Package managers
-node_modules/
-__pycache__/
-*.egg-info/
+# Python specific
+*.py[cod]
+*$py.class
+*.so
 .Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Generated files
+scraped_titles_*.py
 ```
