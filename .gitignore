@@ -1,56 +1,57 @@
 ```
+# Puppet-related ignores
+*.pp~
+
 # Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Distribution artifacts
+# Build directories
 dist/
 build/
 target/
+.gradle/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Python caches
+.mypy_cache/
+.pytest_cache/
 
-# Go specific
-*.a
-*.exe
-*.dll
-*.so
-*.dylib
-*.test
-*.prof
-
-# Compressed files
+# Common compressed files
 *.zip
 *.gz
 *.tar
