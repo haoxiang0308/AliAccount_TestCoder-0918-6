@@ -1,4 +1,10 @@
 ```
+# VBA specific ignores
+*.vba.bak
+*.vba~
+*.bak
+*~
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
@@ -7,30 +13,21 @@ __pycache__/
 *.exe
 *.dll
 *.so
-*.a
-*.out
+*.class
 
 # Dependencies
-.venv/
-venv/
 node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
@@ -41,9 +38,15 @@ target/
 Thumbs.db
 
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
 # Compressed files
 *.zip
