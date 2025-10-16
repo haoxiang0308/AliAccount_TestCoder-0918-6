@@ -1,30 +1,14 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.pbc
-
-# Dependencies
-cpan/
-local/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-*.swo
+*.sh.swp
+*.sh.swo
 
-# Editors
-.vscode/
-.idea/
+# Shell script temp files
+tmp.*
+*.tmp.sh
+*.temp.sh
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+# Logs
+*.log
 ```
