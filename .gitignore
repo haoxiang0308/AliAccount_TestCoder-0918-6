@@ -1,33 +1,36 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
+*.jar
+target/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Go-specific
-*.a
-*.so
-*.dylib
-*.dll
-*.exe
-*.test
-*.prof
-cover.out
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Package manager caches
+node_modules/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
