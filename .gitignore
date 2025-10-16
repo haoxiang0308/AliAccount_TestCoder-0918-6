@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The added file `keras_model_gryvrhrs.py` is a Python source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pbc
+*.o
+*.obj
+*.out
+
+# Dependencies
+cpan/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+```
