@@ -1,38 +1,40 @@
 ```
-# Compiled files
-*.m
+# Puppet related
+*.pp.bak
+*.rb.bak
 
-# Logs and temp files
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
+# Dependencies and build artifacts
 node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
 dist/
 build/
 target/
 .gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
