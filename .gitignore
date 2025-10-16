@@ -1,31 +1,12 @@
 ```
-# VBA related files
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbs
-*.wsf
-*.wsc
+# Compiled and build artifacts
+*.cr
 
-# Compiled VBA files
-*.exd
-*.frx
-*.ctl
-
-# Excel specific
-*.xlsb
-*.xlsm
-*.xltm
-*.xlam
-*.xla
-
-# Backup files
-*~$*
-*.bak
+# Logs and temp files
 *.tmp
+*.log
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 ```
