@@ -1,21 +1,40 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.s
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
 *.out
-*.exe
-*.dll
-*.so
-*.a
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
 
-# Executable files
-test_add
-
-# Temporary files
+# Temp files
 *.tmp
-*.swp
+*.temp
+*.bak
+*.backup
 
 # Logs
 *.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
