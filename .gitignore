@@ -1,4 +1,31 @@
 ```
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present
+# VBA related files
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbs
+*.wsf
+*.wsc
+
+# Compiled VBA files
+*.exd
+*.frx
+*.ctl
+
+# Excel specific
+*.xlsb
+*.xlsm
+*.xltm
+*.xlam
+*.xla
+
+# Backup files
+*~$*
+*.bak
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
