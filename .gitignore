@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The file `find_emails.pl` is a Perl source file and should be tracked in version control.
+Nothing should be ignored since the changes only include source code files (.cpp and .h) without any build artifacts, dependencies, or temporary files.
