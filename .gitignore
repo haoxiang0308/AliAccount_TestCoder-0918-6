@@ -1,15 +1,13 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pbc
+*.class
 *.o
 *.obj
 *.out
 
 # Dependencies
-cpan/
-local/
+.libs/
+.libs-debug/
 
 # Logs and temp files
 *.log
@@ -17,13 +15,24 @@ local/
 *.swp
 
 # Editors
-.vscode/
 .idea/
-*.swp
-*.swo
+*.iml
+*.iws
+*.ipr
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Gradle
+.gradle/
+build/
+dist/
+
+# Android specific
+*.apk
+*.aar
+*.dex
+gen/
+bin/
 ```
