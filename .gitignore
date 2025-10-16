@@ -1,26 +1,17 @@
-```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.o
-*.obj
-*.out
+```gitignore
+# Image files (if generated/computed)
+*.png
 
-# Dependencies
-cpan/
-local/
+# R-specific
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*~
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Logs
+*.log
 ```
