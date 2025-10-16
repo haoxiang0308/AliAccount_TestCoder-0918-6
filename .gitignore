@@ -1,5 +1,3 @@
-(button-style-7492.css is a source file, not a build artifact or dependency, so no ignores needed)
+(check_disk_usage.sh is a shell script source file, so no ignores are needed)
 
-```css
-
-```
+(empty — output nothing)
