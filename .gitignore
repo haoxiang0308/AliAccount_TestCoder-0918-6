@@ -1,9 +1,18 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.hi
+*.o
 
-# Configuration files that might contain sensitive data
-*.ini
+# Dependencies
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
