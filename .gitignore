@@ -1,4 +1,4 @@
-```
+```python
 # Compiled and build artifacts
 *.pyc
 __pycache__/
@@ -6,7 +6,7 @@ __pycache__/
 # Dependencies
 .venv/
 venv/
-node_modules/
+pip-wheel-metadata/
 
 # Logs and temp files
 *.log
@@ -22,27 +22,15 @@ node_modules/
 .vscode/
 .idea/
 
-# Python specific
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
 
-# Generated files
-scraped_titles_*.py
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 ```
