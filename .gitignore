@@ -1,18 +1,24 @@
 ```
-# Compiled and build artifacts
-*.js
+# Shell script artifacts
+*.sh.swp
+*.sh~
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment and config
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
