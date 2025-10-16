@@ -1,0 +1,48 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "GameFramework/PlayerController.h"
+#include "3vr3s46iz8.generated.h"
+
+/**
+ * A3vr3s46iz8 - Handles player input for the game
+ */
+UCLASS()
+class A3vr3s46iz8 : public APlayerController
+{
+GENERATED_BODY()
+
+public:
+// Sets default values for this character's properties
+A3vr3s46iz8();
+
+protected:
+// Called when the game starts or when spawned
+virtual void BeginPlay() override;
+
+public:
+// Called every frame
+virtual void Tick(float DeltaTime) override;
+
+// Called to bind functionality to input
+virtual void SetupInputComponent() override;
+
+// Movement input functions
+void MoveForward(float Value);
+void MoveRight(float Value);
+
+// Look input functions
+void LookUp(float Value);
+void Turn(float Value);
+
+// Action input functions
+void Jump();
+void Fire();
+
+private:
+// Stores the movement input vector
+FVector2D MovementInput;
+
+// Stores the look input vector
+FVector2D LookInput;
+};
