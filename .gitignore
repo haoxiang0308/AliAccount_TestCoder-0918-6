@@ -1,4 +1,21 @@
 ```
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present
+# Compressed files
+*.tar.xz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+
+# Zig-specific
+zig-*/
 ```
