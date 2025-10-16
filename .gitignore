@@ -1,17 +1,1 @@
-```
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Go build artifacts
-*.o
-*.a
-*.so
-*.exe
-*.out
-*.obj
-
-# Temp file from the change list
-tmp.mvnrHIz7S.go
-```
+Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are legitimate source code files that should be tracked in version control.
