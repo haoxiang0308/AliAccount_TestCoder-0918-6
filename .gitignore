@@ -1,43 +1,17 @@
 ```
-# Zig build artifacts and dependencies
-zig-linux-x86_64-0.13.0/
-*.tar.xz
+# Script backup files
+*.sh.bak
+*.sh~
 
-# Temporary files
+# Temporary and backup files
+*.bak
 *.tmp
-*.swp
-*.swo
+*.backup
+*~
+```
 
-# Logs
-*.log
+Wait, let me reconsider. The files `backup_script.sh` and `cQU7HOJahI.sh` appear to be shell scripts, and there's no indication they are build artifacts, dependencies, or temporary files that should be ignored. They appear to be source code files.
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
+```
 
 ```
