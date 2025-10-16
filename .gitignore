@@ -1,31 +1,55 @@
 ```
-# VBA related files
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbs
-*.wsf
-*.wsc
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Compiled VBA files
-*.exd
-*.frx
-*.ctl
+# Dependencies
+.venv/
+venv/
 
-# Excel specific
-*.xlsb
-*.xlsm
-*.xltm
-*.xlam
-*.xla
-
-# Backup files
-*~$*
-*.bak
+# Logs and temp files
+*.log
 *.tmp
+*.swp
 
-# System files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.egg-info
+.installed.cfg
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage*
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+__pycache__/
+*.pyc
+*~
+.rej
+.merge_file_*
 .DS_Store
 Thumbs.db
 ```
