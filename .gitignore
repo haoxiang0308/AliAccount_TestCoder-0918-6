@@ -8,23 +8,20 @@
 # Dependencies
 target/
 lib_managed/
-project_target/
+project/
+.scala_dependencies
+.scala_history
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
