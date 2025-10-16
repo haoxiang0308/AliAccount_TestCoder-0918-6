@@ -1,5 +1,34 @@
 ```
-# Generated from file changes
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present - no ignores needed
+# Compiled files
+*.m~
+
+# Backup files
+*~
+
+# MATLAB specific
+*.mat
+*.fig
+*.mex*
+*.o
+*.obj
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
