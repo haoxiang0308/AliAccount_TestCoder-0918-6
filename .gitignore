@@ -1,28 +1,27 @@
 ```
-# Scala build system
-.bsp/
-.scala-build/
+# Assembly files build artifacts
+*.o
+*.obj
+*.out
 
-# Compiled files
-*.class
-*.jar
-*.war
-*.ear
-*.scala_bj
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
 
-# Dependencies
-lib_managed/
-project/project/
-target/
+# Logs
+*.log
 
-# IDE
-.idea/
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
-*.iml
-*.ipr
-*.iws
+.idea/
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 ```
