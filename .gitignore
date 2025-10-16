@@ -1,4 +1,1 @@
-```
-# Configuration
-*.toml
-```
+Nothing should be ignored in this case, as the added file `database_config.ini` is a configuration file that should typically be tracked in version control (unless it contains sensitive information, which would require a more specific rule). Since only a config file was added and no build artifacts, dependencies, or temporary files are present in the changes, no additional ignore rules are needed.
