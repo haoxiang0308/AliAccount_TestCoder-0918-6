@@ -1,28 +1,5 @@
-```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+(postgres_connect_s891uzmu.py is a source file, so no ignores needed)
 
-# Dependencies
-.julia/
-.julia-*/ 
-deps/
-test/
-docs/build/
+```python
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.julia/config/
-.julia/logs/
-
-# Julia-specific
-Manifest.toml
-Project.toml
-.julia/environments/
 ```
