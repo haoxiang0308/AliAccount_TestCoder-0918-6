@@ -1,4 +1,1 @@
-```toml
-# Configuration file artifacts
-*.toml
-```
+Nothing to output - the change list contains only a source file (LoginFormComponent.vue) which should not be ignored.
