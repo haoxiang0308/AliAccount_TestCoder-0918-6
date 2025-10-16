@@ -1,17 +1,11 @@
 ```
-# Puppet-related compiled files
-*.pp_compiled
-*.ppc
+# Compiled and build artifacts
+*.html
 
-# Temporary files
+# Temp files
 *.tmp
-*.temp
+*.swp
 
 # Logs
 *.log
-
-# Environment files
-.env
-.env.local
-*.env.*
 ```
