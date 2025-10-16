@@ -1,5 +1,5 @@
-(random_string_var.hcl is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-```hcl
-
+```
+# Build artifacts and generated files
+*.json
+output/
 ```
