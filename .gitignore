@@ -1,1 +1,29 @@
-Nothing to output - the added file 'hello.adb' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+matlab/
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
