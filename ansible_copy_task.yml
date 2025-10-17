@@ -1,0 +1,10 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file with random name
+      copy:
+        src: /path/to/source/file.txt
+        dest: "/tmp/file_{{ 100000 | random }}.txt"
+      vars:
+        ansible_python_interpreter: /usr/bin/python3
