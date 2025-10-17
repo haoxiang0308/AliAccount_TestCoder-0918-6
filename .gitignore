@@ -1,38 +1,33 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.tmp
-
-# Simulation and build outputs
-sim/
-build/
-target/
+*.plc
+*.plx
 
 # Dependencies
-*.lib
-*.so
-*.dll
-*.a
+cpan/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Coverage and testing
+.coverage
 coverage/
 htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
+*.gcda
+*.gcno
+*.gcov
 
 # System files
 .DS_Store
