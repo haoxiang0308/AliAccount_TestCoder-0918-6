@@ -1,5 +1,51 @@
-(person_5f2c8b4a.rb is a source code file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.plc
+*.o
+*.obj
 
-```ruby
+# Dependencies
+lib/
+local/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+target/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+
+# Perl specific
+blib/
+pm_to_blib/
+*.tar.gz
+
+# System files
+.DS_Store
+Thumbs.db
 ```
