@@ -1,1 +1,41 @@
-Nothing should be ignored since the added file '707a15be772ebafa.f90' is a source code file (.f90 is a Fortran source file extension).
+```
+# Images
+*.png
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage/
+htmlcov/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+```
