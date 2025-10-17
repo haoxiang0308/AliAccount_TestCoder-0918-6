@@ -1,17 +1,5 @@
 ```
-# Puppet-related compiled files
-*.pp_compiled
-*.ppc
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
+*.txt
+swap_result_*.txt
+swap_template
 ```
