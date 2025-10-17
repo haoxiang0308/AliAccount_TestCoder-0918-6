@@ -1,3 +1,34 @@
-(script_f06f1dde410b7eb8.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
+```
+# Dart/Flutter build artifacts
+.dart_tool/
+.build/
+dist/
+*.dart.js
+*.dart.js.map
+*.part.js
+*.part.js.map
+*.sum
 
-(empty)
+# Dependencies
+.pub/
+.packages
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+```
