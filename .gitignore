@@ -1,10 +1,5 @@
 ```
-#Temp files
-*.tmp
-tmp.*
-
-#Compiled files
-*.pyc
+# Compiled and build artifacts
 *.o
 *.obj
 *.exe
@@ -13,60 +8,30 @@ tmp.*
 *.a
 *.out
 
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
+# Dependencies
 target/
-.gradle/
+**/target/
 
-#Editors
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-#System
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
 *.env.*
 
-#Logs
-*.log
-
-#Coverage
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-#Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Rust-specific
+Cargo.lock
+**/Cargo.lock
 ```
