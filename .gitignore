@@ -1,38 +1,9 @@
 ```
-# Database files
-*.sql
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Editor/IDE files
-.vscode/
-.idea/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.env/
-target/
-build/
-dist/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Images
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webm
 ```
