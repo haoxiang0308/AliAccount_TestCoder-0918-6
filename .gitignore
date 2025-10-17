@@ -1,80 +1,46 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
-# Serverless framework
-.serverless/
-.sls/
-.serverless_plugins/
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.ilk
+*.idb
+*_i.c
+*_p.c
+*.tlb
+*.tlh
 *.tmp
-*.temp
-
-# Editor/IDE files
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.sln.docstates
+*.user.docstates
+.vs/
 .vscode/
-.idea/
-*.swp
-*.swo
 
-# Dependencies and build artifacts
-node_modules/
-dist/
-build/
-target/
-.venv/
-venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
+# Dependencies
+packages/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+```
 
-# System files
-.DS_Store
-Thumbs.db
+Wait, let me reconsider this. The added files are just `.cs` source files, which are not build artifacts or dependencies. Following rule 6, if the changes contain only source files, I should output nothing.
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
+```
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
