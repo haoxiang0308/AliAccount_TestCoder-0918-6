@@ -1,50 +1,5 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+(product_class_12345.ts is a source file, so no .gitignore rules needed)
 
-# Virtual environments
-venv/
-.venv/
-env/
+```ts
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Testing
-.pytest_cache/
-.mypy_cache/
 ```
