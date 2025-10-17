@@ -1,1 +1,34 @@
-Nothing should be ignored in this case, as the added file `database_config.ini` is a configuration file that should typically be tracked in version control (unless it contains sensitive information, which would require a more specific rule). Since only a config file was added and no build artifacts, dependencies, or temporary files are present in the changes, no additional ignore rules are needed.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
+
+# Dependencies
+matlab/
+*.mat
+*.fig
+*.mlock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
