@@ -1,1 +1,1 @@
-Nothing should be ignored since the changes only include source code files (.R, .py) and an image file (.png), with no build artifacts, dependencies, or temporary files present.
+Nothing should be ignored based on the provided file changes, as they only contain Python source files (.py) without any build artifacts, dependencies, or temporary files.
