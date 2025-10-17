@@ -1,20 +1,97 @@
 ```
-# Shell script artifacts
-*.sh.swp
-*.sh~
+# Docker-related
+Dockerfile*
 
-# Environment files
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+go/pkg/
+
+# Compiled/Build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs and temp files
-*.log
-*.tmp
+# Editors/IDEs
+.vscode/
+.idea/
 *.swp
 *.swo
+*.tmp
 
-# System files
+# System
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.pytest_cache/
+.mypy_cache/
+.tox/
+.venv/
+
+# Go
+go/pkg/
+*.a
+*.o
+*.so
+*.out
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.tar
+*.zip
+target/
+.gradle/
+build/
+.DS_Store
 ```
