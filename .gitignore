@@ -1,24 +1,34 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+*.d.ts
 
 # Dependencies
-ebin/
-deps/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+.nyc_output/
+
+# Distribution and build directories
+dist/
+build/
+out/
 ```
