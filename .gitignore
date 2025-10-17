@@ -1,16 +1,10 @@
 ```
 # Compiled and build artifacts
-*.plc
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-lib/
 vendor/
 
 # Logs and temp files
@@ -18,26 +12,17 @@ vendor/
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Build directories
-build/
-dist/
-target/
-out/
+# Editors
+.vscode/
+.idea/
 
-# Package managers
-node_modules/
-__pycache__/
-*.egg-info/
-.Python
+# Go-specific
+*.a
+*.so
+*.dylib
 ```
