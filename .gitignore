@@ -1,1 +1,22 @@
-(random_latex_39497ddf950bf538.tex is a source file, not a build artifact or temp file, so nothing should be ignored)
+```
+# PowerShell/Windows specific
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
