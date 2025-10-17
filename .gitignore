@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file 'PayableContract.sol' is a source code file that should be tracked in version control.
+```
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
