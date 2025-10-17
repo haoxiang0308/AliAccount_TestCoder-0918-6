@@ -1,9 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
-
-# XML files (if they are temporary/generated)
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file 'OizuX2tKJs.f90' is a source code file (Fortran source file) which should not be ignored.
