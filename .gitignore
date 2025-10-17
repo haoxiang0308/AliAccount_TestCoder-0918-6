@@ -1,9 +1,24 @@
 ```
+# Puppet-related build artifacts
+*.pp~
+
 # Temporary files
 *.tmp
-*.temp
-tmp.*
+*.swp
+*.swo
 
-# XML files (if they are temporary/generated)
-*.xml
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.log
+
+# Build/dist directories
+build/
+dist/
+target/
 ```
