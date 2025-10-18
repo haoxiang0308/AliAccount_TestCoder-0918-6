@@ -1,12 +1,40 @@
 ```
-# Backup and temp files
-*backup*
-*.tmp
+# Erlang/OTP specific ignores
+.eunit/
+.coverage/
+.erlang.cookie
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
 *.swp
+*~
 
-# Shell scripts (if they are temporary)
-*.sh
+# Dependencies and build artifacts
+deps/
+_build/
+ebin/
+include/
+priv/
 
-# Test files
-test_file.txt*
+# Logs
+*.log
+log/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
