@@ -1,29 +1,8 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-*.xlam
-*.xltm
-*.potm
-*.ppsm
-*.pptm
-*.docm
-*.dotm
-
-# Backup and temporary files
+# Temporary files
 *.tmp
-*.bak
-*.~*
-*.backup
-~$*
+*.temp
 
-# System files
-.DS_Store
-Thumbs.db
+# Generated files
+*_*.json
 ```
