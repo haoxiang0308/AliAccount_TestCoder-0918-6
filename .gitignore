@@ -1,27 +1,43 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-*.xlam
-*.xltm
-*.potm
-*.ppsm
-*.pptm
-*.docm
-*.dotm
+# Compiled Scala files
+*.class
 
-# Backup and temporary files
+# Temporary files
 *.tmp
-*.bak
-*.~*
-*.backup
-~$*
+*.temp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
 
 # System files
 .DS_Store
