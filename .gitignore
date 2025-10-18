@@ -1,7 +1,12 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# user_schema.graphql should be tracked
+# Script backup files
+*.sh.bak
+*.sh~
 
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
