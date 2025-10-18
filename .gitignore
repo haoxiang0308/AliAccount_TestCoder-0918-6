@@ -1,52 +1,34 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Dart/Flutter build artifacts
+.dart_tool/
+.packages
+build/
+*.g.dart
+*.freezed.dart
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Dependencies
+pubspec.lock
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editor
 .vscode/
 .idea/
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
+*.swp
+*.swo
 
-# Distribution / packaging
-.Python
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-*$py.class
-*$py.data
-*$py.metadata
-*.so
-*.zip
-*.tar.gz
-*.egg-info/
-.egg-info/
-dist/
-build/
-*.egg
-*.whl
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
