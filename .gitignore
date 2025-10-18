@@ -1,25 +1,15 @@
 ```
-# Gradle
-.gradle/
-build/
-dist/
-target/
+# Zig build artifacts
+zig-cache/
+zig-out/
 
-# Kotlin
-*.class
-*.jar
-*.war
-*.ear
-*.kotlin_metadata
+# Dependencies
+deps/
 
-# Logs
+# Logs and temp files
 *.log
-hs_err_pid*.log
-
-# Temp files
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -29,7 +19,6 @@ hs_err_pid*.log
 # Editors
 .vscode/
 .idea/
-*.swp
 
 # OS
 .DS_Store
