@@ -1,9 +1,5 @@
 ```
-# GraphQL files - preserve source files
-# Note: .graphql files are source code, not build artifacts
-
-# If this project generates compiled artifacts, add common patterns:
-*.pyc
+# Compiled and build artifacts
 *.class
 *.o
 *.obj
@@ -14,31 +10,35 @@
 *.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
+venv/
 __pycache__/
+.mypy_cache/
+.pytest_cache/
+node_modules/
 dist/
 build/
 target/
 .gradle/
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-*.log
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
