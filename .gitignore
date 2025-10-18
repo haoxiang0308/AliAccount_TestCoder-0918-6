@@ -1,8 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-
-# Generated files
-*_*.json
+# Test files
+*.test.*.js
 ```
