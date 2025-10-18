@@ -1,22 +1,4 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.dll
-*.exe
-*.obj
-*.o
-
-# Dependencies
-.paket/
-.packages/
-bin/
-obj/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vs/
-.vshost/
+# Configuration files
+*.toml
 ```
