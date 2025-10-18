@@ -1,44 +1,70 @@
 ```
-# Configuration and task files
-*.yml
-*.yaml
+# Build artifacts
+*.json
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Python
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Dependencies
-.venv/
-venv/
-.env/
-node_modules/
-
-# Build directories
-dist/
-build/
-*.egg-info/
 
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.Python
+
+# Compiled Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
