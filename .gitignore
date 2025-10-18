@@ -1,11 +1,31 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Build outputs
+# Dependencies
+.venv/
+venv/
+node_modules/
 dist/
 build/
-coverage/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
@@ -15,48 +35,15 @@ coverage/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Logs
-*.log
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
+# Coverage
+coverage/
 htmlcov/
-.coverage.*
-.nosetests
-
-# JavaScript
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-jspm_packages/
-
-# Vite specific
-!.vite/
-vite.config.js.timestamp-*.mjs
-
-# Temporary files
-*.tmp
-*.temp
-tmp/
-.temp/
+.coverage
 
 # Compressed files
 *.zip
