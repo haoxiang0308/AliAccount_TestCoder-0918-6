@@ -1,23 +1,16 @@
-```yaml
-# Ansible artifacts
-*.retry
-*.log
-
-# Temporary files
+```
+#Temp files
 *.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
 *.swp
 *.swo
 
-# Logs
+#Shell script temp files
+*.sh.swp
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
 *.log
 ```
