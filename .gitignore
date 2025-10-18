@@ -1,10 +1,5 @@
-```
-# Web artifacts
-*.html
+(button-style-2847.css is a source file, so no .gitignore needed)
 
-# Temp files
-*.tmp
+```gitignore
 
-# Logs
-*.log
 ```
