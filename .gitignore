@@ -1,1 +1,31 @@
-Nothing should be ignored in this case, as the added file is a source code file (.swift) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Erlang/OTP specific
+.eunit/
+.coverage/
+ebin/
+test/cover/
+*.plt
+*.dump
+
+# Dependencies
+rebar3/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
