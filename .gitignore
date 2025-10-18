@@ -1,4 +1,34 @@
 ```
-# JSON response files
-*.json
+# Compiled files
+*.hi
+*.o
+*.so
+*.dyn_o
+*.dyn_hi
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
 ```
