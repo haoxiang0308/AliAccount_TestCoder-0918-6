@@ -1,34 +1,10 @@
 ```
-# Kubernetes/Docker related
-*.yaml
-*.yml
+# Web artifacts
+*.html
 
-# If this is a Kubernetes project with potential build artifacts
-build/
-dist/
-target/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temp files
 *.tmp
 
 # Logs
 *.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Dependency directories (if any are detected in future)
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
 ```
