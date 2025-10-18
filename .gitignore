@@ -1,1 +1,31 @@
-Nothing should be ignored in this case, as only a source file (hello.html) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.obj
+*.out
+
+# Dependencies
+.dune/
+.opam/
+_jbuild/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
