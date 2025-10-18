@@ -1,20 +1,22 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.js.map
+*.min.js
+dist/
+build/
 
 # Dependencies
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
