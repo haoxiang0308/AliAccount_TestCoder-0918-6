@@ -1,46 +1,84 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.scala
-target/
-
 # Dependencies
-lib_managed/
-project/project/
-*.lock
+node_modules/
 
-# Editors
-.idea/
-.vscode/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build outputs
+dist/
+build/
+coverage/
 
 # Environment
 .env
 .env.local
 .env.*
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
 # OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
-coverage/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
 htmlcov/
-*.coverage
+.coverage.*
+.nosetests
 
-# Scala specific
-*.tasty
-*.jar
-*.class
-lib_managed/
-project/project/
-.sbt/
-target/
+# JavaScript
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+jspm_packages/
+
+# Vite specific
+!.vite/
+vite.config.js.timestamp-*.mjs
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+.temp/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
