@@ -1,41 +1,32 @@
 ```
-# Docker related
-*Dockerfile*
-
-# Python specific
+# Compiled and build artifacts
 *.pyc
 __pycache__/
-*.pyo
-*.pyd
+*.o
+*.obj
+*.out
 
 # Dependencies
-venv/
 .venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# Build/dist
+# Build directories
 dist/
 build/
-*.egg-info/
-
-# OS generated
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
-htmlcov/
-coverage/
+target/
 ```
