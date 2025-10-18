@@ -1,3 +1,41 @@
-(config_1760793292.toml is a config file, which should not be ignored)
+```
+# Docker related
+*Dockerfile*
 
-(empty — output nothing)
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Dependencies
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Build/dist
+dist/
+build/
+*.egg-info/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+htmlcov/
+coverage/
+```
