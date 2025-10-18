@@ -1,16 +1,16 @@
 ```
-# JSON data files
-*.json
-
-# Environment files
-.env
-.env.local
-*.env.*
+# XML files (build artifacts or generated)
+*.xml
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -23,27 +23,30 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
+target/
+.gradle/
 
 # Build artifacts
 dist/
 build/
-target/
 *.pyc
 *.class
 *.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
 # Compressed files
 *.zip
