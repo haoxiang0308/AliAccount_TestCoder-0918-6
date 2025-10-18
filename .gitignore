@@ -1,19 +1,33 @@
 ```
-# Temporary shell script files
-*.sh~
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Backup files
-*~
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
-# Environment files
+# Environment
+.venv/
+venv/
 .env
 .env.local
 *.env.*
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
 ```
