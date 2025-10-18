@@ -1,41 +1,4 @@
-```
-# Docker related
-*Dockerfile*
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Dependencies
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build/dist
-dist/
-build/
-*.egg-info/
-
-# OS generated
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
-htmlcov/
-coverage/
+```toml
+# Configuration file
+4XEpDFm7N5FJ.toml
 ```
