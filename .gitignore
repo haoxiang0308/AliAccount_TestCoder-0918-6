@@ -1,32 +1,23 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Compiled Java/Scala classes
+*.class
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+target/
+lib/
+project/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
-MANIFEST
+# Temp files
+*.tmp
+.DS_Store
+Thumbs.db
 ```
