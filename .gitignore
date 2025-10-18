@@ -1,66 +1,137 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
+# Coverage and test reports
 coverage/
 htmlcov/
+*.coverage
+
+# Distribution and build directories
+dist/
+build/
+target/
+out/
+lib/
 
 # Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
+__pycache__/
 *.pyc
 *.pyo
-*.pyd
 .Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-
-# Cache
-.mypy_cache/
-.pytest_cache/
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
 .tox/
 .coverage
-htmlcov/
+
+# Node.js specific
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+jspm_packages/
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+target/
+.gradle/
+build/
+
+# C/C++ specific
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+
+# Go specific
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage
+InstalledFiles
+lib/bundler/man/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Rust specific
+target/
+Cargo.lock
+
+# Julia specific
+julia-*/
+
+# Zig specific
+zig*
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# System files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+apidoc/
 ```
