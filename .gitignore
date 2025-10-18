@@ -1,10 +1,1 @@
-(random_filename.txt is a temporary file that should be ignored)
-
-#Temporary files
-random_filename.txt
-ry124wwycg.json
-
-#Environment files
-*.env
-*.env.local
-*.env.*
+Nothing to output - the added file 'greeting_widget_12345.dart' is a source code file and should not be ignored.
