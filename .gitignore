@@ -1,4 +1,4 @@
 ```
-# Build system
-Makefile_compilation_rule_*
+# SQL query files
+*.sql
 ```
