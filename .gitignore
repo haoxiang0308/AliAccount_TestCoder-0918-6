@@ -1,4 +1,1 @@
-```toml
-# Configuration file
-atKEnRBsP1oy.toml
-```
+Nothing should be ignored based on the provided file changes, as they only contain Python source files (.py) which are legitimate source code files that should be tracked in version control.
