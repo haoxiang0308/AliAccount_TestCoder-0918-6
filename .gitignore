@@ -1,8 +1,1 @@
-```
-# Kubernetes manifests
-*.yaml
-*.yml
-
-# If these are generated files, ignore them
-nginx-deployment-*.yaml
-```
+Nothing should be ignored since only a Python source file (.py) was added.
