@@ -1,7 +1,41 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# user_schema.graphql should be tracked
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pip-selfcheck.json
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
 ```
