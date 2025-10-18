@@ -1,4 +1,5 @@
 ```
-# Build system
-Makefile_317385
+#Temp files
+*.tmp
+*.bas
 ```
