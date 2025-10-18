@@ -1,13 +1,37 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Gradle
+.gradle/
+build/
+dist/
+target/
 
-# Tests
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
+# Kotlin
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+
+# Logs
+*.log
+hs_err_pid*.log
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
 ```
