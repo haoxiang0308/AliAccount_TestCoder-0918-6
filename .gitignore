@@ -1,32 +1,71 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Logs and temp files
+# Simulation and synthesis files
+*.vcd
+*.fst
 *.log
-*.tmp
-*.swp
+*.pb
 
-# Environment
+# Dependencies and build directories
+build/
+dist/
+target/
+
+# Environment and temp files
 .env
 .env.local
-*.env.*
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
 
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
-MANIFEST
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
