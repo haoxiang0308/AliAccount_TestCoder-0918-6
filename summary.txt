@@ -1,0 +1,14 @@
+Python Script for Filtering DataFrame and Saving to Randomly Named .py File
+
+This script demonstrates how to:
+1. Create a DataFrame using Pandas
+2. Apply filtering operations to the DataFrame
+3. Generate a random filename
+4. Save the filtered DataFrame to a .py file with proper Python syntax
+
+Key features:
+- Uses pandas for DataFrame operations
+- Uses random and string modules for generating random filenames
+- Properly serializes the DataFrame so it can be reconstructed from the saved file
+- Includes multiple filtering examples
+- Generated files are executable Python scripts that recreate the filtered data
