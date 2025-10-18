@@ -1,0 +1,37 @@
+/* 旋转动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  animation: rotate 2s linear infinite;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* 可选：添加一个圆形样式 */
+.rotate-circle {
+  border-radius: 50%;
+}
+
+/* 更快的旋转动画 */
+.rotate-fast {
+  animation: rotate 0.5s linear infinite;
+}
+
+/* 慢速旋转动画 */
+.rotate-slow {
+  animation: rotate 4s linear infinite;
+}
