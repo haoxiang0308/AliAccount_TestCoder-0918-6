@@ -1,23 +1,26 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Logs and temporary files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-
-# Temp files
 *.tmp
-*.bak
-*.backup
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Generated API response files
+api_response_*.json
 ```
