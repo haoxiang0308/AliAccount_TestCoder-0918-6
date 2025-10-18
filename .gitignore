@@ -1,8 +1,13 @@
 ```
-# Temporary files
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Generated files
-*_*.json
+# Random/temporary files
+random_*
 ```
