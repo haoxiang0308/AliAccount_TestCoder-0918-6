@@ -1,16 +1,33 @@
 ```
-#Temp files
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
+
+# Dependencies
+.opam/
+.dune/
+_build/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-#Shell script temp files
-*.sh.swp
+# Editors
+.vscode/
+.idea/
 
-#System files
-.DS_Store
-Thumbs.db
-
-#Logs
-*.log
+# OCaml specific
+*.annot
+*.spot
+*.spit
+*.cmt
+*.cmti
 ```
