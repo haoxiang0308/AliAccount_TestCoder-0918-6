@@ -1,26 +1,23 @@
 ```
-# Logs and temporary files
+# Compiled Java files
+*.class
+
+# Dependencies
+lib/
+libs/
+target/
+
+# Logs and temp files
 *.log
 *.tmp
+
+# Editors
+.vscode/
+.idea/
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Generated API response files
-api_response_*.json
 ```
