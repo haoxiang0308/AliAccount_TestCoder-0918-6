@@ -1,1 +1,31 @@
-Nothing should be ignored since only a PHP source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
+
+# Environment
+.env
+.env.local
+.env.
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+```
