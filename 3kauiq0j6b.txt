@@ -1,0 +1,9 @@
+URL: https://example.com
+Title: Example Domain
+--------------------------------------------------
+URL: https://python.org
+Title: Welcome to Python.org
+--------------------------------------------------
+URL: https://github.com
+Title: GitHub · Build and ship software on a single, collaborative platform · GitHub
+--------------------------------------------------
