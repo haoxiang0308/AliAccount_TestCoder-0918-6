@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+package profile;
+
+// Сообщение, представляющее профиль пользователя
+message Profile {
+  string id = 1;
+  string username = 2;
+  string email = 3;
+  string full_name = 4;
+  int32 age = 5;
+  string avatar_url = 6;
+  repeated string roles = 7;
+  map<string, string> metadata = 8;
+}
+
+// Запрос на получение профиля
+message GetProfileRequest {
+  string user_id = 1;
+}
+
+// Ответ с профилем
+message GetProfileResponse {
+  Profile profile = 1;
+  bool success = 2;
+  string message = 3;
+}
+
+// Сервис для работы с профилями
+service ProfileService {
+  // Метод для получения профиля пользователя
+  rpc GetProfile(GetProfileRequest) returns (GetProfileResponse);
+  
+  // Дополнительные методы, которые могут быть полезны
+  rpc GetMyProfile(EmptyRequest) returns (GetProfileResponse);
+  rpc UpdateProfile(UpdateProfileRequest) returns (GetProfileResponse);
+}
+
+// Пустой запрос для получения своего профиля
+message EmptyRequest {
+}
+
+// Запрос на обновление профиля
+message UpdateProfileRequest {
+  Profile profile = 1;
+}
