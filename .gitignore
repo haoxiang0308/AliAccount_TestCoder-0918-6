@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added file is a source code file (.swift) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Generated from docker-compose file
+docker-compose-*.yml
+```
