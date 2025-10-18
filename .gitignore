@@ -1,10 +1,33 @@
-(random_filename.txt is a temporary file that should be ignored)
+```
+# Ada build artifacts
+*.o
+*.ali
+*.out
+obj/
+lib/
 
-#Temporary files
-random_filename.txt
-ry124wwycg.json
+# Temporary files
+*.tmp
+*.swp
 
-#Environment files
-*.env
-*.env.local
+# Environment and config
+.env
+.env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
