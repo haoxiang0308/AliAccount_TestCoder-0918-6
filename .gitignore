@@ -1,15 +1,12 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+```bash
+# Shell script backups
+*.sh.bak
+*~
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 ```
