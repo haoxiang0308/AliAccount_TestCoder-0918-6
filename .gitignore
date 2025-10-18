@@ -1,8 +1,15 @@
 ```
-# Kubernetes manifests
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# If these are generated files, ignore them
-nginx-deployment-*.yaml
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
