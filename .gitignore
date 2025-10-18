@@ -14,6 +14,7 @@ env/
 # Temporary files
 *.tmp
 *.swp
+*.swo
 
 # Environment files
 .env
@@ -23,23 +24,12 @@ env/
 # Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
+*.pyc
+*.pyo
+*.pyd
 
 # Build artifacts
-dist/
 build/
-*.o
-*.obj
-*.out
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Dependency directories
-node_modules/
-.mypy_cache/
-.pytest_cache/
+dist/
+*.egg-info/
 ```
