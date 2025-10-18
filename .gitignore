@@ -1,23 +1,15 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.pyc
+__pycache__/
+*.class
 *.o
 *.obj
+*.exe
 *.dll
 *.so
 *.a
-*.lib
-*.dylib
-*.class
-*.jar
-*.war
-*.zip
-*.tar
-*.gz
-*.bz2
-*.xz
-*.7z
-*.rar
+*.out
 
 # Dependencies
 node_modules/
@@ -25,19 +17,16 @@ venv/
 .venv/
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
@@ -53,7 +42,8 @@ dist/
 build/
 target/
 .gradle/
-__pycache__/
+
+# Cache directories
 .mypy_cache/
 .pytest_cache/
 ```
