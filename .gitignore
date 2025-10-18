@@ -1,48 +1,47 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+target/
+lib/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+
+# Java specific
+*.jar
+*.war
+*.ear
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -67,4 +66,37 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# Node
+node_modules/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+venv.bak/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
 ```
