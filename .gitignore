@@ -1,1 +1,26 @@
-Nothing to ignore - the added file 'user_interface_893724.ts' is a TypeScript source file which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+_build/
+
+# Dependencies
+rebar3/
+.erlang.mk/
+.deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
