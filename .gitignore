@@ -1,11 +1,22 @@
 ```
-# Script files
-*.sh
+# Compiled and build artifacts
+*.pl~
 
-# Temp files
-*.tmp
-*.temp
+# Environment
+.env
+.env.local
+*.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
