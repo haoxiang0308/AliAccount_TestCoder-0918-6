@@ -1,31 +1,15 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-.terraform.lock.hcl
+# VBA files
+*.vba
 
-# Environment
-.env
-.env.local
-.env.
+# Compiled VBA files
+*.bin
+*.db
 
-# Logs
-*.log
-
-# Temporary files
+# Excel/Office temp files
 *.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
+*.temp
+*.cache
+*~
 Thumbs.db
-
-# IDE
-.vscode/
-.idea/
 ```
