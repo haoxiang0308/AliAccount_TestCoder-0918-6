@@ -1,1 +1,26 @@
-Nothing should be ignored in this case, as only a source file (hello.html) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.ex
+*.beam
+*.o
+*.obj
+
+# Dependencies
+.deps/
+_ebuild/
+ebin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
