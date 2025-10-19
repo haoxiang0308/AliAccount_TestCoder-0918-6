@@ -1,66 +1,31 @@
-```
-# Database files
-*.sql
+```rust
+# Compiled and build artifacts
+target/
+*.rs.bk
+*.rlib
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# Build artifacts
-dist/
-build/
-target/
-.gradle/
-
-# Editors
-.vscode/
-.idea/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
