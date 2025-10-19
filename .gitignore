@@ -1,4 +1,6 @@
-```toml
-# Configuration file
-4XEpDFm7N5FJ.toml
+```
+# Logs
+*.log
+
+server.log
 ```
