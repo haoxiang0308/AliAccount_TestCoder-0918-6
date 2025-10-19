@@ -1,23 +1,25 @@
 ```
-# Compiled Java files
-*.class
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
 # Dependencies
-lib/
-libs/
-target/
+ebin/
+deps/
+_build/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Editors
-.vscode/
-.idea/
 *.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
