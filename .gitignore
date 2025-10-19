@@ -1,4 +1,33 @@
 ```
-# Temporary data files
-*_*.json
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.fsi
+*.fsx~
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# F# specific
+*.dll
+*.exe
+*.pdb
+*.cache
+*.compiled
 ```
