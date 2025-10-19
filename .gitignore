@@ -1,3 +1,1 @@
-Nothing should be ignored in this case, as the added file 'uoLO4TNzbI.cpp' is a source code file (.cpp) which should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
-
-(empty output)
+Nothing should be ignored based on the provided file changes. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should be tracked in version control.
