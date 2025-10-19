@@ -1,39 +1,56 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# GraphQL schema files are source code - don't ignore them
+# Only ignore common build artifacts and temp files if present
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies (if any directories exist)
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Distribution artifacts
+# Build artifacts
 dist/
 build/
-*.egg-info/
+target/
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Compression files
+# Compressed files
 *.zip
 *.gz
 *.tar
