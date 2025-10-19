@@ -1,1 +1,57 @@
-Nothing should be ignored since only a Python source file (.py) was added.
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dll
+*.dylib
+*.tar
+*.tgz
+*.tbz
+*.tbz2
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+
+# Build artifacts
+build/
+dist/
+*.build/
+*.so
+*.dll
+*.dylib
+
+# Julia environments
+.julia/
+*.julia/
+Julia_ENV/
+env/
+.Julia_env/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Compressed files
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+```
