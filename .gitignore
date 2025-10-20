@@ -1,4 +1,26 @@
 ```
-# Configuration files
-*.xml
+# Compiled and build artifacts
+*.ex
+*.beam
+*.o
+*.obj
+
+# Dependencies
+.deps/
+_ebuild/
+ebin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
