@@ -1,10 +1,1 @@
-```
-# Web artifacts
-*.html
-
-# Temp files
-*.tmp
-
-# Logs
-*.log
-```
+(script_00054.sh is a source file, not a build artifact, dependency, or temp file, so no .gitignore rules needed)
