@@ -1,18 +1,17 @@
-```rust
+```
 # Compiled and build artifacts
-target/
-*.rs.bk
-*.rlib
-*.so
-*.dylib
-*.dll
+*.cr
 
 # Dependencies
-Cargo.lock
+lib/
+deps/
+.crystal/
+.sass-cache/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
@@ -25,7 +24,7 @@ Cargo.lock
 *.swp
 *.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
