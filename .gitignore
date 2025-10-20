@@ -1,4 +1,3 @@
 ```
-# Test files
-*.test.*.js
+fortran_prog_*.f90
 ```
