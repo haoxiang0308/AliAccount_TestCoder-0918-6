@@ -1,18 +1,24 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
 *.exe
 *.dll
 *.so
-*.a
+*.o
+*.obj
 *.out
+*.class
+*.pyc
+__pycache__/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
+.env
+.env.local
+*.env.*
+
+# Build directories
 dist/
 build/
 target/
@@ -22,12 +28,6 @@ target/
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
@@ -42,10 +42,8 @@ coverage/
 htmlcov/
 .coverage
 
-# MyPy
+# Python specific
 .mypy_cache/
-
-# PyTest
 .pytest_cache/
 
 # Compressed files
