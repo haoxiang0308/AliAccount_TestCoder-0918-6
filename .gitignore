@@ -1,35 +1,3 @@
-```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+(button-style-384729.css is a CSS file, which is a source code file, so it should not be added to .gitignore)
 
-# Dependencies
-.venv/
-venv/
-env/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-```
+(empty — output nothing)
