@@ -1,0 +1,42 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+# Check if filename is provided as argument
+if (@ARGV != 1) {
+    print "Usage: $0 <filename>\n";
+    exit 1;
+}
+
+my $filename = $ARGV[0];
+
+# Check if file exists
+unless (-e $filename) {
+    print "Error: File '$filename' does not exist.\n";
+    exit 1;
+}
+
+# Open file for reading
+open(my $fh, '<', $filename) or die "Cannot open file '$filename': $!";
+
+my %word_count;
+
+# Read file line by line
+while (my $line = <$fh>) {
+    # Convert to lowercase and split into words
+    $line = lc($line);
+    my @words = $line =~ /\b\w+\b/g;
+    
+    # Count each word
+    foreach my $word (@words) {
+        $word_count{$word}++;
+    }
+}
+
+close($fh);
+
+# Print word frequencies in descending order of count
+print "Word frequencies in '$filename':\n";
+foreach my $word (sort { $word_count{$b} <=> $word_count{$a} } keys %word_count) {
+    print "$word: $word_count{$word}\n";
+}
