@@ -1,0 +1,45 @@
+/* CSS styles for a button with shadow effects */
+
+.shadow-button {
+  /* Basic button styling */
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #4285f4;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  /* Shadow effects */
+  box-shadow: 
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover effect with enhanced shadow */
+.shadow-button:hover {
+  background-color: #3367d6;
+  transform: translateY(-2px);
+  box-shadow: 
+    0 8px 16px rgba(0, 0, 0, 0.25),
+    0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Active/click effect with reduced shadow */
+.shadow-button:active {
+  transform: translateY(0);
+  box-shadow: 
+    0 2px 4px rgba(0, 0, 0, 0.2),
+    0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Focus state for accessibility */
+.shadow-button:focus {
+  outline: none;
+  box-shadow: 
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    0 6px 12px rgba(0, 0, 0, 0.15),
+    0 0 0 3px rgba(66, 133, 244, 0.4);
+}
