@@ -1,1 +1,26 @@
-Nothing to output - the change list contains only a single source file (.rb) with no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Database files
+*.sql
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+```
