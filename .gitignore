@@ -1,4 +1,10 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Swap files
+swap_output_*.txt
+swap_template
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
 ```
