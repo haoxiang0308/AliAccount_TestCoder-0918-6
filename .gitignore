@@ -1,9 +1,4 @@
 ```
-# XML files
-*.xml
-
-# If this is a generated file, ignore all xml files
-# Otherwise, if it's a data/config file, it should be versioned
-# Based on the pattern, treating as potentially generated
-*.xml
+# CI/CD workflows
+.github/
 ```
