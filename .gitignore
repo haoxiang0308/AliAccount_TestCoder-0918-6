@@ -1,1 +1,38 @@
-(tasks_list_a1b2c3d4.md)
+```fsharp
+# Bytecode and compiled files
+*.fsxproj.intermediate
+*.fsi
+*.fsx.dll
+*.fsx.exe
+*.fsxoptdata
+*.fsxres
+
+# Build output
+bin/
+obj/
+
+# Dependencies
+.paket/
+packages/
+
+# Editor files
+.vs/
+*.userprefs
+*.suo
+*.user
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
