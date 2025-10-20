@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes, as they only include source code files (.py files) without any build artifacts, dependencies, or temporary files.
+```toml
+# Configuration files that might contain sensitive data
+*.toml.local
+*.toml.dev
+*.toml.prod
+config.local.toml
+config.dev.toml
+config.prod.toml
+app_config.local.toml
+app_config.dev.toml
+app_config.prod.toml
+37w5m80e3i.local.toml
+37w5m80e3i.dev.toml
+37w5m80e3i.prod.toml
+```
