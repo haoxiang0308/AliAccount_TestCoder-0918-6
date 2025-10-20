@@ -1,4 +1,31 @@
 ```
-# Build system
-Makefile_compilation_rule_*
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+target/
 ```
