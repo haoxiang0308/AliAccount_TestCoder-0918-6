@@ -1,15 +1,4 @@
 ```
-# VBA files
-*.vba
-
-# Compiled VBA files
-*.bin
-*.db
-
-# Excel/Office temp files
 *.tmp
-*.temp
-*.cache
-*~
-Thumbs.db
+tmp.*
 ```
