@@ -1,33 +1,10 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# R plots and generated images
+Rplots.pdf
+*.png
 
-# Testing
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# Environment
-.venv/
-venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System
-.DS_Store
-Thumbs.db
+# R build artifacts
+.Rproj.user/
+.Rhistory
+.Rdata
 ```
