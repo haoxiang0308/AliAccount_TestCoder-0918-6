@@ -1,12 +1,9 @@
-```bash
-# Shell script backups
-*.sh.bak
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
 ```
+# Julia-specific compiled files
+*.ji
+*.so
+
+# Julia installation directory
+julia-*/
+```
+julia.tar.gz
