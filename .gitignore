@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should be tracked in version control.
+```swift
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+
+# Swift build artifacts
+*.swiftmodule/
+*.swiftdoc
+*.sib
+*.swiftdip
+
+# Build directories
+build/
+DerivedData/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+```
