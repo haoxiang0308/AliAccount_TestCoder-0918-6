@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added files are all source code files (.py and .lua files) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# CI/CD
+.github/workflows/
+```
