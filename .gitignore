@@ -1,1 +1,3 @@
-Nothing should be ignored since the added file `user_mutation.graphql` is a source code file (.graphql extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+todo-list-component.jsx
+```
