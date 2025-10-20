@@ -2,7 +2,6 @@
 # Temporary files
 *.tmp
 *.swp
-*.swo
 
 # Logs
 *.log
@@ -15,21 +14,11 @@
 # Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
+# Build artifacts
+build/
+dist/
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
 *.out
 
@@ -38,17 +27,7 @@ node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+*.pyc
 
 # Compressed files
 *.zip
