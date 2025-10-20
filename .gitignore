@@ -1,57 +1,24 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dll
-*.dylib
-*.tar
-*.tgz
-*.tbz
-*.tbz2
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
 
-# Build artifacts
-build/
-dist/
-*.build/
-*.so
-*.dll
-*.dylib
+# Dependencies
+lib_managed/
+project/
+*.lock
 
-# Julia environments
-.julia/
-*.julia/
-Julia_ENV/
-env/
-.Julia_env/
+# Editors
+.idea/
+.vscode/
 
-# Temporary files
-*.tmp
-*.temp
-*~
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
-
-# Compressed files
-*.gz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
 ```
