@@ -1,5 +1,5 @@
+(variable_config_abc123.hcl is a source/config file, so no ignores needed)
+
+```hcl
+
 ```
-# Zig installation directory
-zig-*/
-```
-zig.tar.xz
