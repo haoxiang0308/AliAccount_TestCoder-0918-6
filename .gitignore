@@ -1,3 +1,24 @@
-(button_style_83749.css is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.plx.*
 
-(empty - output nothing)
+# Dependencies
+cpanfile/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
