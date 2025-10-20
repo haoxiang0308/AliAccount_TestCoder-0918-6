@@ -1,0 +1,11 @@
+mutation CreateUser($input: CreateUserInput!) {
+  createUser(input: $input) {
+    id
+    username
+    email
+    firstName
+    lastName
+    createdAt
+    updatedAt
+  }
+}
