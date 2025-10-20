@@ -1,16 +1,10 @@
 ```
-# Ada build artifacts
-*.o
-*.ali
-*.out
-obj/
-lib/
-
-# Temporary files
+# Jenkins artifacts
+*.log
 *.tmp
 *.swp
 
-# Environment and config
+# Environment
 .env
 .env.local
 *.env.*
@@ -19,15 +13,31 @@ lib/
 .vscode/
 .idea/
 
-# Logs
-*.log
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
 # System files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
