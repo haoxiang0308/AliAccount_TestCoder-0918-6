@@ -1,31 +1,73 @@
 ```
 # Compiled and build artifacts
-*.o
+*.exe
+*.dll
+*.so
+*.a
 *.obj
 *.out
+obj/
+bin/
+Debug/
+Release/
 
-# Executables
-max_array_finder
+# Dependencies
+packages/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python/
+pip-log.txt
+pip-selfcheck.json
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.backup
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
+*.env
+.env*
 
 # Editors
 .vscode/
 .idea/
-
-# Backup files
-*~
-*.bak
 *.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build and dist
+dist/
+build/
+target/
+out/
+_output/
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.gradle/
+node_modules/
 
 # OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+Thumbs.db:encryptable
+*:encryptable
 ```
