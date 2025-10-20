@@ -1,31 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# XML files
+*.xml
 
-# Executables
-max_array_finder
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Backup files
-*~
-*.bak
-*.swp
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# If this is a generated file, ignore all xml files
+# Otherwise, if it's a data/config file, it should be versioned
+# Based on the pattern, treating as potentially generated
+*.xml
 ```
