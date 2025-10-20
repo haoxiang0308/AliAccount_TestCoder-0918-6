@@ -1,9 +1,53 @@
 ```
-# Temporary files
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+*.jl.lib
+*.jl.a
+*.jl.obj
+*.jl.out
+
+# Dependencies
+.julia/
+*.toml
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Configuration files
-*.toml
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
