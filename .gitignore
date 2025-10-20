@@ -1,1 +1,23 @@
-(button_style_78945.css is a source file, so nothing should be ignored)
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+```
