@@ -1,4 +1,19 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Logs and temp files
+*.log
+
+# Perl-specific
+*.pl~
+*.plx~
+*.pm~
+*.pod~
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Backup files
+*~
+\#*\#
 ```
