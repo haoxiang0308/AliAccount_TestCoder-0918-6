@@ -1,9 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration backup
-database_config.ini
-```
+Nothing should be ignored based on the provided file changes. The only added file is `Point.swift`, which is a source code file and should not be ignored.
