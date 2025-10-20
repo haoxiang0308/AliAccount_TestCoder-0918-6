@@ -1,21 +1,11 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Dependencies
-.venv/
-venv/
-env/
-ENV/
+# Temporary Dockerfiles
+Dockerfile.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -25,10 +15,4 @@ ENV/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
