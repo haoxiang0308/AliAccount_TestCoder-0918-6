@@ -1,35 +1,30 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-pip-log.txt
-pipenv/
-.Python
-*.egg-info/
-.eggs/
-
-# Logs and temp files
-*.log
+# VBA/Excel files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.ds
+*.user
+*.cache
 *.tmp
-*.swp
-*.swo
 
-# Environment
-.env
-.env.local
-.env.*
+# Excel specific
+*.xlsb
+*.xlsm
+*.xltm
+*.xltx
+*.xlam
+*.xla
+*.xlc
+*.xld
+*.xll
+*.xlm
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Backup files
+*~
+*.bak
+*.old
+*.~*
 ```
