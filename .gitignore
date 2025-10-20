@@ -1,31 +1,21 @@
 ```
-# Ada build artifacts
+# Compiled and build artifacts
+*.beam
 *.o
-*.ali
-*.out
-obj/
-lib/
+*.obj
 
-# Temporary files
+# Dependencies
+ebin/
+deps/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Environment and config
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# Logs
-*.log
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
 
 # System files
 .DS_Store
