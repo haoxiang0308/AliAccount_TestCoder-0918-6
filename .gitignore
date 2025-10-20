@@ -1,30 +1,28 @@
 ```
-# VBA/Excel files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.ds
-*.user
-*.cache
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+matlab/
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
 
-# Excel specific
-*.xlsb
-*.xlsm
-*.xltm
-*.xltx
-*.xlam
-*.xla
-*.xlc
-*.xld
-*.xll
-*.xlm
+# Editors
+.vscode/
+.idea/
 
-# Backup files
-*~
-*.bak
-*.old
-*.~*
+# System files
+.DS_Store
+Thumbs.db
 ```
