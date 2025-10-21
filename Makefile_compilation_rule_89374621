@@ -1,0 +1,16 @@
+CC = gcc
+CFLAGS = -Wall -g
+
+# Default target
+all: test_program
+
+# Rule to compile the C program
+test_program: test_program.c
+	$(CC) $(CFLAGS) -o test_program test_program.c
+
+# Clean target to remove compiled files
+clean:
+	rm -f test_program
+
+# Phony targets
+.PHONY: all clean
