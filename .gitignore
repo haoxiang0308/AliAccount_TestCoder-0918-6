@@ -1,18 +1,63 @@
-```
-# Temp files
-*.tmp
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+dist/
+build/
+target/
+.cache/
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+#Dependencies
+.venv/
+venv/
+node_modules/
+julia-*/
+zig*/
+.gradle/
+#Editors and IDEs
+.vscode/
+.idea/
 *.swp
 *.swo
-
-# Environment files
+*.log
+*.tmp
+#Environment files
 .env
 .env.local
-*.env.*
-
-# Logs
-*.log
-
-# PowerShell temp files
-ho97z36en6.ps1
-temp_filename.txt
-```
+.env.*
+#System files
+.DS_Store
+Thumbs.db
