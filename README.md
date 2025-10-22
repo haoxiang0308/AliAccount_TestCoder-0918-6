@@ -1,85 +1,59 @@
-# Elixir Compile-Time Info Macro
+# Kotlin协程网络请求示例
 
-This project defines an Elixir macro that prints compile-time information and saves it to a randomly named `.ex` file.
+此项目演示了如何使用Kotlin协程发起网络请求并将结果保存到随机命名的.kt文件中。
 
-## How the Macro Works
+## 代码说明
 
-The `print_compile_info` macro does the following:
+### SimpleNetworkRequest.kt
 
-1. **Gathers compile-time information** using `__CALLER__`:
-   - File path where the macro is called
-   - Line number where the macro is called
-   - Module where the macro is called
-   - Current function (if applicable)
-   - Optional description provided by the user
-   - Timestamp
+这是主要的Kotlin文件，包含以下功能：
 
-2. **Prints the information** to the console during compilation
+1. **协程网络请求模拟**：
+   - 使用`kotlinx.coroutines`库
+   - `performNetworkRequest()`函数模拟网络请求（使用delay模拟网络延迟）
+   - 返回模拟的JSON响应数据
 
-3. **Saves the information** to a randomly named file with format: `compile_info_{timestamp}_{random_suffix}.ex`
+2. **随机文件生成**：
+   - `generateRandomFileName()`函数生成随机的.kt文件名
+   - 使用字母和数字组合确保文件名唯一性
 
-## File Contents
+3. **文件保存**：
+   - `saveToRandomFile()`函数将网络请求结果保存到随机命名的.kt文件中
+   - 使用`Dispatchers.IO`进行文件I/O操作
 
-The randomly named file will contain:
-```elixir
-# Compile-time Information
-# Generated at: 2023-04-18 10:30:45.123456Z
+### 依赖项
 
-%{
-  file: "/path/to/your/file.ex",
-  line: 15,
-  module: Example,
-  function: {:test_function, 0},
-  description: "Testing compile info macro",
-  timestamp: 1681812645
-}
-```
+- `kotlinx-coroutines-core:1.6.4` - 协程库
+- `kotlin-stdlib:1.8.0` - Kotlin标准库
 
-## Example Usage
+## 如何运行
 
-```elixir
-defmodule Example do
-  use CompileInfoMacro
-  
-  def test_function do
-    print_compile_info("Testing compile info macro")
-    :ok
-  end
-end
-```
-
-When compiled, this would print:
-```
-Compile-time Info:
-  File: "/workspace/compile_info_macro.ex"
-  Line: 15
-  Module: Example
-  Function: {:test_function, 0}
-  Description: "Testing compile info macro"
-  Timestamp: 1681812645
-  Saved to: compile_info_1681812645_1234.ex
-```
-
-And create a file with the compile-time information.
-
-## Installation
-
-To use this macro, you need to have Elixir installed on your system:
+在正常环境下，您可以通过以下步骤运行此代码：
 
 ```bash
-# On Ubuntu/Debian
-curl -sSL https://packages.erlang-solutions.com/erlang-solutions_2.0_all.deb | sudo dpkg -i -
-sudo apt update
-sudo apt install elixir
+# 编译
+kotlinc -cp "kotlinx-coroutines-core-1.6.4.jar:kotlin-stdlib-1.8.0.jar" SimpleNetworkRequest.kt -d out.jar
 
-# On macOS with Homebrew
-brew install elixir
-
-# On Windows
-# Use the installer from https://elixir-lang.org/install.html
+# 运行
+kotlin -cp "out.jar:kotlinx-coroutines-core-1.6.4.jar:kotlin-stdlib-1.8.0.jar" SimpleNetworkRequestKt
 ```
 
-Then compile the file:
-```bash
-elixir compile_info_macro.ex
-```
+## 预期输出
+
+运行后，程序将：
+1. 模拟发起网络请求
+2. 等待1秒（模拟网络延迟）
+3. 显示模拟的网络响应
+4. 生成一个随机命名的.kt文件（如：Generated_aBcD1eFg.kt）
+5. 将网络请求结果保存到该文件中
+
+## 生成的文件
+
+生成的.kt文件将包含：
+- 网络请求的原始数据
+- 生成时间戳
+- 一个可执行的Kotlin函数来访问数据
+
+## 注意
+
+本示例使用模拟的网络请求，因为实际的HTTP请求需要额外的网络库（如Ktor或OkHttp）。在实际应用中，您可以用真正的HTTP客户端替换模拟函数。
