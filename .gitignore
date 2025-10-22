@@ -1,4 +1,9 @@
-```
-# Test files
-*.test.*.js
-```
+# Thrift files
+*.thrift
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
