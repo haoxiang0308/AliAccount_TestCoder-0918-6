@@ -1,1 +1,18 @@
-Nothing should be ignored in this case, as only a source file (hello.html) was added without any build artifacts, dependencies, or temporary files.
+# Image processing artifacts
+processed_image.jpg
+sample_image.jpg
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+# Runtime logs
+*.log
+# IDE and editor
+.vscode/
+.idea/
+# Environment files
+.env
+.env.local
+.env.*
