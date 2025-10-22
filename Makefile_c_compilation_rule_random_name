@@ -1,0 +1,19 @@
+# Makefile for C program compilation
+CC = gcc
+CFLAGS = -Wall -g
+TARGET = program
+SOURCE = main.c
+
+# Default target
+all: $(TARGET)
+
+# Rule to compile the C program
+$(TARGET): $(SOURCE)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCE)
+
+# Clean build artifacts
+clean:
+	rm -f $(TARGET)
+
+# Phony targets
+.PHONY: all clean
