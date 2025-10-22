@@ -1,15 +1,73 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
+# LaTeX temporary files
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
 *.out
-*.class
-*.jar
+*.toc
+*.bbl
+*.blg
+*.lof
+*.lot
+*.ilg
+*.ind
+*.idx
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glg
+*.ist
+*.idx
+*.ilg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+# Editor backups
+*~
+# Temporary files
+*.tmp
+*.temp
+# OS generated files
+.DS_Store
+Thumbs.db
+# Log files
+*.log
+# Auxiliary files
+*.aux
+*.lof
+*.lot
+*.synctex.gz
+*.out
+*.toc
+*.bbl
+*.blg
+*.lof
+*.lot
+*.ilg
+*.ind
+*.idx
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glg
+*.ist
+# Build directories
+build/
+dist/
+# Environment files
+.env
+.env.local
+.env.*
+# IDE specific
+.vscode/
+.idea/
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -32,37 +90,3 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env/
-.env.local
-.env.*
-.julia/
-.julia-*/
-.julia-*
-.julia-*/.*
-.julia-*/**/*
-julia-*/
-zig*/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-# Build directories
-dist/
-build/
-coverage/
-htmlcov/
-.coverage
