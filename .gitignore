@@ -1,40 +1,24 @@
 ```
-# Compiled Python files
+#Compiled and build artifacts
 *.pyc
-__pycache__/
-
-# Dependencies
+pycache/
+*.o
+*.obj
+dist/
+build/
+#Dependencies
 .venv/
 venv/
-pip-log.txt
-pipenv.lock
-
-# Logs and temp files
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
+#Environment
 .env
 .env.local
-.env.*
-
-# Editors
+.env.
+#Editors
 .vscode/
 .idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Testing
-.pytest_cache/
-.coverage
-htmlcov/
-coverage/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
 ```
