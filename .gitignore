@@ -1,29 +1,60 @@
-```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-*.xlam
-*.xltm
-*.potm
-*.ppsm
-*.pptm
-*.docm
-*.dotm
-
-# Backup and temporary files
-*.tmp
-*.bak
-*.~*
-*.backup
-~$*
-
-# System files
+# Elixir build artifacts and cache
+compile_info_*.ex
+*.beam
+ebin/
+deps/
+._*
+# Dependencies
+deps/
+# Editors
+.vscode/
+.idea/
+# Logs
+*.log
+# Environment
+.env
+.env.local
+# OS generated files
 .DS_Store
 Thumbs.db
-```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+# Build directories
+_build/
+# Hex packages
+_hex/
+# Test coverage
+.coverage
+coverage/
+# Generated files
+*.exs.swp
+*.ex.swp
+# Erlang/OTP
+.erlang.cookie
+# Mix files
+mix.lock
+# Documentation
+doc/
+# Private directories
+priv/
+# Configuration files
+config/config.exs
+config/dev.exs
+config/prod.exs
+config/test.exs
+# Generated test files
+test/test_helper.exs
+test/*_test.exs
+# Elixir macros
+lib/*.ex
+# Project specific
+elixir_macro_project/.formatter.exs
+elixir_macro_project/README.md
+elixir_macro_project/mix.exs
+elixir_macro_project/lib/elixir_macro_project.ex
+elixir_macro_project/lib/example_usage.ex
+elixir_macro_project/test/elixir_macro_project_test.exs
+elixir_macro_project/test/test_helper.exs
+elixir_macro_project/test_macro.exs
