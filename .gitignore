@@ -1,34 +1,24 @@
-```
-# Compiled files
-*.hi
+```plaintext
+#Compiled and build artifacts
+*.pyc
+pycache/
 *.o
-*.so
-*.dyn_o
-*.dyn_hi
-
-# Dependencies
-.cabal-sandbox/
-cabal-dev/
+*.obj
 dist/
-dist-newstyle/
-.stack-work/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
-
-# Environment
+*.swp
+#Environment
 .env
 .env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
+.env.*
+#Editors
+.vscode/
+.idea/
 ```
