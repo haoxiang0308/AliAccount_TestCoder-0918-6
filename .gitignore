@@ -1,9 +1,13 @@
-```
-# Temporary and backup scripts
-*.sh~
-
-# Backup files
-*~
-.bak
-.backup
-```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.
+# Editors
+.vscode/
+.idea/
+# Generated JSON response
+api_response_98765.json
