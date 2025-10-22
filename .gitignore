@@ -1,47 +1,46 @@
-```
-# Configuration files
-*.toml
-
-# Environment and sensitive files
-.env
-.env.local
-*.env.*
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-dist/
-build/
-target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.ali
+*.tmp
+
+# Dependencies
 .venv/
 venv/
-.env/
-.env.local
+node_modules/
+target/
+.gradle/
+.julia/
+.zig/
 
-# Editors and IDE
+# Build and distribution directories
+dist/
+build/
+coverage/
+htmlcov/
+.coverage
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
 
 # Compressed files
 *.zip
@@ -66,4 +65,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
