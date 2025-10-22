@@ -1,34 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Generated from file changes
 
-# Dependencies
-.venv/
-venv/
-env/
-ENV/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-```
+# HTML files (no need to ignore, they are source files)
+# No build artifacts, dependencies, or temp files detected
+# Empty .gitignore as per rule 6 and 7
