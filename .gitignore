@@ -1,11 +1,15 @@
-```
-# Compiled files
-*.m~
+# Backup files
+*.bak
 
-# Temp files
-*.tmp
+# Editor files
+.vscode/
+.idea/
 *.swp
-
-# Logs
+*.swo
 *.log
-```
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
