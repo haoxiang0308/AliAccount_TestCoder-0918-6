@@ -1,12 +1,5 @@
 ```
-# Script backup files
-*.sh.bak
-*.sh~
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+*.class
+*.o
+*.obj
 ```
