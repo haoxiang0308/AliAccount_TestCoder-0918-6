@@ -1,5 +1,2 @@
-(variable_config_abc123.hcl is a source/config file, so no ignores needed)
-
-```hcl
-
-```
+# This project only contains source/config files; no build artifacts, dependencies, or temp files are present.
+# Therefore, .gitignore is empty.
