@@ -1,12 +1,2 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-max_finder
-
-# Temporary result files
-*.txt
 ```
