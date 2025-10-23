@@ -1,4 +1,4 @@
-#Compiled and build artifacts
+# Compiled and build artifacts
 *.pyc
 *.class
 *.o
@@ -8,10 +8,6 @@
 *.so
 *.a
 *.out
-*.log
-*.tmp
-*.swp
-*.swo
 *.zip
 *.gz
 *.tar
@@ -34,10 +30,11 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-#Dependencies
-.venv/
-venv/
+
+# Dependencies and package directories
 node_modules/
+venv/
+.venv/
 __pycache__/
 dist/
 build/
@@ -45,19 +42,29 @@ target/
 .gradle/
 .julia/
 .julia/
-.julia/
-.julia/
-#Editors and IDEs
+julia-*/
+zig*/
+
+# IDE and editor files
 .vscode/
 .idea/
-#Environment files
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment and config files
 .env
 .env.local
 .env.*
-#Coverage and test artifacts
+
+# Test and coverage reports
+.coverage
 coverage/
 htmlcov/
-.coverage
-#System files
-.DS_Store
-Thumbs.db
+.pytest_cache/
+.mypy_cache/
+
+# Kotlin/Gradle specific
+libs/
+*.jar
