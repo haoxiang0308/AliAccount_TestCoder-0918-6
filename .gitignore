@@ -1,19 +1,16 @@
-```
 # Compiled and build artifacts
-*.mex*
+*.pyc
+*.class
 *.o
 *.obj
+*.exe
 *.dll
 *.so
 *.a
-*.lib
-*.dylib
-*.class
-*.jar
-*.war
+*.out
 *.zip
-*.tar
 *.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -39,31 +36,31 @@ node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
 dist/
 build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
-julia-*/
-zig*/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editors and IDEs
+.vscode/
+.idea/
 *.swp
 *.swo
+*.log
+*.tmp
 
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
 
-# System
+# System files
 .DS_Store
 Thumbs.db
-```
