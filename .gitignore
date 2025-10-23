@@ -30,37 +30,34 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 #Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
+venv/
+node_modules/
 target/
 .gradle/
-
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
+.julia/
+.julia-*/
+.zig/
+#Logs and temp files
 *.log
 *.tmp
-
-#Environment files
+*.swp
+*.swo
+*.cache
+#Environment
 .env
 .env.local
 .env.*
-
+#Editors
+.vscode/
+.idea/
 #System files
 .DS_Store
 Thumbs.db
-
-#Coverage and test output
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
+.mypy_cache/
+.pytest_cache/
