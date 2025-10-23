@@ -1,44 +1,63 @@
-```
-# Configuration and task files
-*.yml
-*.yaml
-
-# Logs and temp files
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
 *.tmp
 *.swp
-
-# Environment
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+#Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia/
+.julia/
+.julia/
+#Editors and IDEs
+.vscode/
+.idea/
+#Environment files
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Dependencies
-.venv/
-venv/
-.env/
-node_modules/
-
-# Build directories
-dist/
-build/
-*.egg-info/
-
-# OS generated files
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+#System files
 .DS_Store
 Thumbs.db
-```
