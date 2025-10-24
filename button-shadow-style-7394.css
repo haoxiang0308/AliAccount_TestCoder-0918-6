@@ -1,0 +1,62 @@
+/* CSS for styling a button with shadow */
+
+.shadow-button {
+  /* Basic button styling */
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #4285f4;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  
+  /* Shadow effect */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  
+  /* Smooth transition for hover effect */
+  transition: all 0.3s ease;
+}
+
+.shadow-button:hover {
+  background-color: #3367d6;
+  /* Increase shadow on hover for a lifted effect */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.shadow-button:active {
+  /* Reduce shadow when button is pressed */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+}
+
+/* Alternative button style with more pronounced shadow */
+.shadow-button-alt {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  background-color: #f8f9fa;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  cursor: pointer;
+  
+  /* More pronounced shadow effect */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  
+  /* Smooth transition for hover effect */
+  transition: all 0.3s ease;
+}
+
+.shadow-button-alt:hover {
+  background-color: #ffffff;
+  /* Increase shadow on hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.shadow-button-alt:active {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(0);
+}
