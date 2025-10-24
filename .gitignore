@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file `variable_config_abc123.hcl` appears to be a configuration file that should be tracked in version control.
+(focus-input-directive.vue is a source file, so no ignores needed)
+
+```vue
+
+```
