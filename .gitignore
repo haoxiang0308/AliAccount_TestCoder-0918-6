@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `README_1760946707.md` is a markdown source file that should be tracked in version control.
+```
+# Build system
+*.mk
+```
