@@ -1,25 +1,29 @@
 ```
-# Temporary and generated files
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
 *.tmp
 *.swp
-*.swo
-
-# Logs
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Database/query files with dynamic names
-*insert_users_query_* 
-*users_insert_*
-*.sql
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.local
 ```
