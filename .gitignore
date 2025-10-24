@@ -1,6 +1,4 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*.ini
+# XML files (temporary/intermediate files)
+*.xml
 ```
