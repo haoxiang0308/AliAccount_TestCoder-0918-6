@@ -1,9 +1,3 @@
-```
-# Temporary and backup scripts
-*.sh~
+(button-shadow-style.css is a source file, so no .gitignore content needed)
 
-# Backup files
-*~
-.bak
-.backup
-```
+(empty)
