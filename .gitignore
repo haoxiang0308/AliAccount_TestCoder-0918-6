@@ -1,24 +1,34 @@
 ```
-# Compiled and build artifacts
-*.class
+# R-specific ignores
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+
+# Compiled files
 *.o
 *.obj
-*.out
+*.so
+*.dll
+*.exe
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Dependencies and build artifacts
+lib/
+libs/
+src/*.so
+src/*.dll
+src/*.o
+src/*.obj
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
@@ -35,26 +45,9 @@ coverage/
 htmlcov/
 .coverage
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-target/
-build/
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
+# Cache directories
+.Rproj.user/
+.Rapp.history
+*.RData
+*.Rhistory
 ```
