@@ -1,24 +1,45 @@
 ```
-# XML files
-*.xml
-
-# Build artifacts and dependencies
-dist/
-build/
-target/
-node_modules/
-.venv/
-venv/
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
+*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+.mypy_cache/
 
 # Logs and temp files
 *.log
@@ -26,25 +47,15 @@ __pycache__/
 *.swp
 *.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors and IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
