@@ -1,0 +1,10 @@
+2023-10-24 10:00:01 INFO Application started
+2023-10-24 10:00:05 DEBUG Processing request
+2023-10-24 10:00:10 ERROR Database connection failed
+2023-10-24 10:00:15 INFO Retrying connection
+2023-10-24 10:00:20 WARNING Low memory detected
+2023-10-24 10:00:25 ERROR Failed to process request
+2023-10-24 10:00:30 DEBUG Memory usage: 85%
+2023-10-24 10:00:35 CRITICAL System overload
+2023-10-24 10:00:40 ERROR Unable to save data
+2023-10-24 10:00:45 INFO Application shutdown

@@ -1,11 +1,12 @@
-# Shell scripts
-*.sh
+```
+# Compiled and build artifacts
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
 
 # Editors
 .vscode/
 .idea/
+```
