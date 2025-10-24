@@ -1,8 +1,16 @@
 ```
-# Temporary and shell script files
-*.sh
+# Temporary files
 *.tmp
+*.temp
+*.xml.tmp
+
+# Editor/IDE files
 *.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
@@ -10,41 +18,19 @@
 # Environment
 .env
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+*.env.*
 
 # Dependencies
 node_modules/
-.venv/
 venv/
+.venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-
-# Build artifacts
 dist/
 build/
 target/
-*.pyc
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+.gradle/
 
 # Compressed files
 *.zip

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <firstName>Иван</firstName>
+    <lastName>Петров</lastName>
+    <age>20</age>
+    <major>Информационные технологии</major>
+    <university>Технический университет</university>
+    <course>3</course>
+</student>
