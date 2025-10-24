@@ -1,1 +1,22 @@
-Nothing should be ignored based on the provided file changes, as they only include Python source files (.py) which are source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+.erlang.cookie
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
