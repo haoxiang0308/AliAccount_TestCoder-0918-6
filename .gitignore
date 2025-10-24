@@ -1,13 +1,32 @@
-# Terraform files
-*.tfstate
-*.tfstate.backup
-.terraform/
-*.tfvars
-*.tfvars.json
-# Logs and temp files
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs
 *.log
+
+# Temp files
 *.tmp
+*.temp
 *.swp
-# Editors
-.vscode/
-.idea/
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*
+```
