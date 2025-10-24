@@ -1,21 +1,21 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-test_add_program
+# Julia build artifacts and compiled files
+julia-*/share/julia/compiled/
+julia-*/share/julia/base.cache
+julia-*/share/julia/stdlib/v*/**/*.ji
+julia-*/share/julia/stdlib/v*/**/*.so
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Julia installation directory
+julia-*/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Compressed Julia distribution
+julia.tar.gz
 
-# Editors
-.vscode/
-.idea/
+# Generated files
+*.ji
+*.so
+
+# Test packages and manifests
+**/Manifest.toml
+**/test/test_packages/
 ```
