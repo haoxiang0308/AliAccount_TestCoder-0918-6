@@ -1,8 +1,24 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-.Renviron
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.cc
+*.thrift.go
+*.thrift.csharp
+*.thrift.swift
+*.thrift.d
+*.thrift.js
+*.thrift.st
+*.thrift.erl
+*.thrift.rs
+*.thrift.ts
 ```
