@@ -1,10 +1,25 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# JSON files (if they are config files, preserve them; if they are data/cache, ignore them)
-# Since this appears to be a data file, we'll ignore it
-*.json
+# Editors
+.vscode/
+.idea/
 ```
