@@ -1,1 +1,4 @@
-Nothing to output - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# SQL query files - assuming these are source files
+# No additional ignores needed for this change list
+```
