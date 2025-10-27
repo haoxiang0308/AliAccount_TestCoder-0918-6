@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore as the changes only include Python test files (.py) which are source code files that should not be ignored.
+Nothing should be ignored based on the provided file changes. The only added file is `hello_zig.zig`, which is a source code file and should not be ignored.
