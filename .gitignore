@@ -1,5 +1,17 @@
 ```
-# Puppet related
-*.pp.bak
-*.pp~
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
