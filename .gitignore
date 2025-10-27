@@ -1,15 +1,19 @@
-```gitignore
-# Environment files
-.env
-.env.local
-*.env.*
+```
+# Configuration and deployment files
+*.yml
+*.yaml
 
-# Logs and temporary files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors and IDEs
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
 
@@ -19,32 +23,47 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
-python/
 venv/
 .venv/
-.env/
-.venv.bak/
+env/
+.ENV
 pip-log.txt
 pip-delete-this-directory.txt
-
-# Rust
-target/
-Cargo.lock
-
-# Coverage reports
-coverage/
-htmlcov/
+.tox/
 .coverage
-*.coverage
 .coverage.*
-.cov
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Distribution / packaging
+.Python
+_build/
+buck-out/
+build/
+dist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDEs
+.idea/
+*.swp
+*.swo
+*~
 ```
