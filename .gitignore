@@ -1,1 +1,13 @@
-Nothing should be ignored since only a single Haskell source file (.hs) was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.pl
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+```
