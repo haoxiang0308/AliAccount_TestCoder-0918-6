@@ -1,5 +1,4 @@
 ```
-# Configuration files with random names (likely temporary/config)
-*config_*.toml
-*.toml
+# Logs
+*.log
 ```
