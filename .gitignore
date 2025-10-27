@@ -1,73 +1,8 @@
-```yaml
-# Deployment and build artifacts
-*.yaml
-*.yml
-
-# Kubernetes/OpenShift related
-*.yaml~
-*.yml~
-
-# Backup and swap files
-*~
-*.swp
-*.swo
-
-# Log files
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Python artifacts (if Python project detected)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.py~
-.Python
-*.so
-
-# Node.js artifacts (if Node.js project detected)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Build directories (if build system detected)
-dist/
-build/
-target/
-out/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# Dependency directories
-.pip/
-.tox/
-.coverage
-htmlcov/
-
-# Compression files
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.gz
-*.rar
-*.7z
+```
+# Ada build artifacts
+*.o
+*.ali
+*.ads~
+*.adb~
+obj/
 ```
