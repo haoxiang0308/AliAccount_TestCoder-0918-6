@@ -1,5 +1,28 @@
-(car.dart is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
 
-```dart
+# Dependencies
+node_modules/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.nyc_output/
 ```
