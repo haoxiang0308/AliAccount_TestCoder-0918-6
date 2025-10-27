@@ -1,1 +1,20 @@
-Nothing to output - the added file 'dolUeCrham.lua' is a source code file and should not be ignored.
+```
+# Dart/Flutter build artifacts
+.dart_tool/
+.packages
+build/
+*.g.dart
+*.freezed.dart
+*.config.dart
+
+# Dependencies
+pubspec.lock
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+```
