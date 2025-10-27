@@ -1,3 +1,1 @@
-```
-*.mk
-```
+Nothing should be ignored based on the provided file changes. The added file 'form_7394.html' is a source code file that should be tracked in version control.
