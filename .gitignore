@@ -1,13 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-```
+Nothing to output - the added file 'VBA_Sum_Function_12345.bas' is a source code file and should not be ignored.
