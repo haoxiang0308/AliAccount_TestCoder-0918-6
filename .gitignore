@@ -1,26 +1,32 @@
 ```
+# Generated from file changes
+# Protocol buffer files
+*.proto
+
 # Compiled and build artifacts
+*.pyc
+*.class
 *.o
+*.exe
+*.dll
+*.so
+*.a
 *.obj
 *.out
+*.log
+*.tmp
 
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
 dist/
 build/
 target/
 .gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+.mypy_cache/
+.pytest_cache/
 
 # Environment
 .env
@@ -33,7 +39,7 @@ target/
 *.swp
 *.swo
 
-# System files
+# System
 .DS_Store
 Thumbs.db
 
