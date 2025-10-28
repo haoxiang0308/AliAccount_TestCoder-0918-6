@@ -1,4 +1,9 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Environment files
+.env
+.env.local
+*.env.*
+
+# User data files
+user_data_*.json
 ```
