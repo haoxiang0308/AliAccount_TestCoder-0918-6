@@ -1,22 +1,20 @@
 ```
-# Temporary and shell files
-*.sh~
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.o
+*.so
+*.dll
 
-# Environment and config
-.env
-.env.local
-.env.*
+# Images (not ignored as they appear to be output files)
+# scatter_plot_9194.png is kept in version control
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+library/
+# R packages typically installed in user library, not project
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Environment files
+.Rprofile
+Renviron*
 ```
