@@ -1,29 +1,28 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
 *.o
-*.a
-*.dylib
-*.so
-*.bundle
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.log
 
 # Dependencies
-Pods/
-Carthage/
-.swift-version
-
-# Build directories
-build/
-DerivedData/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -36,7 +35,14 @@ DerivedData/
 *.swp
 *.swo
 
-# OS generated files
+# Build and distribution
+dist/
+build/
+target/
 .DS_Store
 Thumbs.db
+
+# Test files (if they follow common patterns)
+*testbench*.v
+*_test.v
 ```
