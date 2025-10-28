@@ -1,1 +1,3 @@
-(book_1761651584.json is a data file, not a build artifact, dependency, or temp file - it appears to be source data that should be tracked)
+```
+# SQL query files are source code - no need to ignore
+```
