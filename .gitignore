@@ -1,4 +1,7 @@
 ```
-# Logs
-*.log
+# Temporary files
+*.tmp
+
+# Generated HTML files
+form_*.html
 ```
