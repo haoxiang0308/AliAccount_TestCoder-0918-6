@@ -1,1 +1,7 @@
-(binary_classifier_model.py and kz7vck80at.py are Python source files, so no build artifacts, dependencies, or temp files to ignore)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array
+```
