@@ -1,20 +1,5 @@
-```
-# Dart/Flutter build artifacts
-.dart_tool/
-.packages
-build/
-*.g.dart
-*.freezed.dart
-*.config.dart
+(todoComponent_v2.jsx is a source file, so no .gitignore rules needed)
 
-# Dependencies
-pubspec.lock
+```gitignore
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
 ```
