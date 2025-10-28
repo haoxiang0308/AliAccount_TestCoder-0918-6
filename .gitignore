@@ -1,1 +1,14 @@
-(binary_classifier_model.py and kz7vck80at.py are Python source files, so no build artifacts, dependencies, or temp files to ignore)
+```
+# VBA specific ignores
+*.vba~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
