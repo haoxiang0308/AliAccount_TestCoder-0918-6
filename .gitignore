@@ -1,3 +1,9 @@
 ```
-*.mk
+# Executables
+max_finder
+
+# Temporary output files
+*.txt
+!*.txt
+output_*.txt
 ```
