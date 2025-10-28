@@ -1,0 +1,68 @@
+/* CSS旋转动画 */
+
+/* 基础旋转动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+/* 另一个旋转动画 - 反向旋转 */
+@keyframes rotate-reverse {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.rotating-reverse {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotate-reverse 2s linear infinite;
+}
+
+/* 旋转加缩放动画 */
+@keyframes rotate-scale {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+.rotating-scaled {
+  width: 100px;
+  height: 100px;
+  background-color: #2ecc71;
+  margin: 50px auto;
+  animation: rotate-scale 3s ease-in-out infinite;
+}
+
+/* 旋转元素的样式 */
+.rotating-element,
+.rotating-reverse,
+.rotating-scaled {
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
