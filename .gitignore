@@ -1,8 +1,4 @@
 ```
-# Configuration and XML files
-*.xml
-
-# Temporary config files
-app-config.xml
-jWhZrtp9zLjB.xml
+# SQL query files - assuming these are source files, not build artifacts
+# No additional ignores needed as these appear to be source files
 ```
