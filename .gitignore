@@ -1,5 +1,1 @@
-```
-zig-cache/
-zig-out/
-*.zig-cache
-```
+Nothing should be ignored in this case, as the added files are source code files (.php files) and there are no build artifacts, dependencies, or temporary files in the changes.
