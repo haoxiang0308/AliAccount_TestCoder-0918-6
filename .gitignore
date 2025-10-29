@@ -1,1 +1,44 @@
-Nothing to output - the added files (AdvancedFocusDirective.vue, FocusDirective.vue, GlobalFocusDirective.vue) are all source code files (.vue files) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
+htmlcov/
+.nyc_output/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Test coverage
+.nyc_output/
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Package manager
+package-lock.json
+yarn.lock
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.nyc_output/
+```
