@@ -1,1 +1,43 @@
-Nothing should be ignored based on the provided file changes. The added file 'zquu9lw6CNfG.kt' is a Kotlin source file which should be tracked in version control.
+```
+# Script files that might be temporary
+*.sh.swp
+*.sh~
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
