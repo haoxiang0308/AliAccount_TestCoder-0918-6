@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes. The added file `word_freq_counter.pl` is a Perl source code file and should not be ignored.
+```
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Package lock
+package-lock.json
+.yarn/
+```
