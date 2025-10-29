@@ -1,59 +1,35 @@
 ```
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-pip-log.txt
-pipenv.lock
-.tox/
+# Compiled files
+*.class
 
-# Build artifacts
-dist/
-build/
-*.egg-info/
-*.so
-*.pyd
+# Dependencies
+venv/
+.venv/
+__pycache__/
 *.pyc
 *.pyo
-*.py.class
 
-# Logs
+# Logs and temp files
 *.log
-logs/
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
-.env~*
-.envrc
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# System
-.DS_Store
-Thumbs.db
-*.tmp
-*.temp
-*.bak
-*.backup
-
-# Docker
-.dockerenv
-!Dockerfile*
+# Build directories
+dist/
+build/
+target/
 ```
