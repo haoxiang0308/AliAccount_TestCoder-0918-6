@@ -1,7 +1,1 @@
-```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
-```
+Nothing to output - the added file 'focus-input-directive.vue' is a source code file and should not be ignored.
