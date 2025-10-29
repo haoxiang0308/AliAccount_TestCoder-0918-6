@@ -1,3 +1,24 @@
-Nothing should be ignored in this case, as the only added file is a Python source file (.py) which should be tracked in version control. The change list contains only source files and no build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-Therefore, the .gitignore should remain empty.
+# Dependencies
+.julia/
+.zig-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
