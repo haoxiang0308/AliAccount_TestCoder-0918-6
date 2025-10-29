@@ -1,23 +1,32 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+```ts
+// Compiled and build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
+*.d.ts
 
-# Temp files
+// Dependencies
+node_modules/
+
+// Logs and temp files
+*.log
 *.tmp
-temp_*.txt
+*.swp
 
-# Environment
+// Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Editor/IDE
+// Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+// Build outputs
+dist/
+build/
+out/
+lib/
 ```
