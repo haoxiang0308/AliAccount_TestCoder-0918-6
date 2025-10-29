@@ -1,1 +1,92 @@
-Nothing should be ignored based on the provided file changes. The added file 'zquu9lw6CNfG.kt' is a Kotlin source file which should be tracked in version control.
+```dart
+# Dart/Flutter specific
+.dart_tool/
+.packages
+.pub/
+build/
+*.g.dart
+*.freezed.dart
+*.config.dart
+
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build outputs
+dist/
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.class
+*.jar
+*.war
+*.ear
+*.apk
+*.aab
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Testing
+*.pytest_cache/
+.mypy_cache/
+.nyc_output/
+```
