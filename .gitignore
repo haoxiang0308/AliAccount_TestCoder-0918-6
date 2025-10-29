@@ -1,4 +1,16 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.asm
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
