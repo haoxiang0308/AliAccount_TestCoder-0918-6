@@ -1,4 +1,32 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.m~
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editor files
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
 ```
