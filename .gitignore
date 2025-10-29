@@ -1,12 +1,4 @@
 ```
-# Temporary files
-*.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# JSON response files (likely temporary)
-api_response_*.json
+# Compiled and build artifacts
+*.fs
 ```
