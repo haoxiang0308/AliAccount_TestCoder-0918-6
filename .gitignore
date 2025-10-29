@@ -1,7 +1,4 @@
-```xml
-# XML files
-*.xml
-
-# Generated files
-student_*.xml
+```
+# Configuration files
+*.toml
 ```
