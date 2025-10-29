@@ -1,17 +1,7 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-# Dependencies
-deps/
-_build/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+# Assembly files that are likely build artifacts
+*.asm
+
+# If these are generated assembly files, ignore them
+# Keep source assembly files if they are hand-written
 ```
