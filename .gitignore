@@ -1,4 +1,5 @@
-```
-# Compiled and build artifacts
-*.ex
+(numbers_loop.f90 is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes, so no .gitignore rules are needed)
+
+```gitignore
+
 ```
