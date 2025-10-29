@@ -1,1 +1,21 @@
-Nothing to ignore - the added file MyToken.sol is a source code file that should be tracked in version control.
+```
+# Vue.js/JavaScript build artifacts
+dist/
+build/
+*.vue.*
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
