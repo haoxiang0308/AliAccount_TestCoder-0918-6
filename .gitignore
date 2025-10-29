@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is a Julia source file (.jl), which should not be ignored.
+Nothing to output - the added file 'HelloWorld.java' is a source code file and should not be ignored.
