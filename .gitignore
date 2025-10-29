@@ -1,1 +1,24 @@
-Nothing should be ignored based on the provided file changes. The added file `README_ogmixua0.md` is a markdown source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.jl.c
+*.jl.o
+*.o
+*.obj
+
+# Dependencies
+julia-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
