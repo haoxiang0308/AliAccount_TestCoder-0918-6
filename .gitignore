@@ -1,9 +1,1 @@
-```
-# Image files
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.webm
-```
+Nothing to ignore - the change list contains only a Puppet source file (.pp) which is source code and should not be ignored.
