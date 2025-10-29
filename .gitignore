@@ -1,5 +1,5 @@
 ```
-# Temporary/Generated shell scripts
-*_check_*.sh
-save_random_*.sh
+# Configuration files
+app_config_*.xml
+config_*.xml
 ```
