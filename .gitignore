@@ -1,1 +1,13 @@
-Nothing should be ignored based on the provided changes. The added file 'WelcomeComponent.jsx' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.hs~
+*.hi
+*.o
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Random temp files
+temp_*.txt
+```
