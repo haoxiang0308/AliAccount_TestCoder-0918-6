@@ -1,4 +1,4 @@
 ```
-# Script backup files
-*.sh
+# Compiled and build artifacts
+*.s
 ```
