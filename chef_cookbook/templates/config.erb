@@ -1,0 +1,15 @@
+# Arquivo de Configuração Gerado por Template do Chef
+# Nome do host: <%= node['hostname'] %>
+# IP: <%= node['ipaddress'] %>
+# Timestamp: <%= Time.now %>
+
+[application]
+name = MyApp
+version = 1.0
+debug = false
+
+[database]
+host = localhost
+port = 5432
+username = myuser
+password = <%= node['app_password'] || 'default_password' %>

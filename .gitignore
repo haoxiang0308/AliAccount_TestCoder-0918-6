@@ -1,7 +1,51 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array
+# Generated files
+generated_config_*.conf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.pot
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+.cover/
+.datapack/
+.rbx/
+env/
+vendor/bundle/
+lib/bundler/man/
+*.lock
+.jruby_gems/
+.jruby_cache/
+.rake_tasks~
+.ridbx/
+.ridb/
+
+# Chef
+.chef/
+.kitchen/
 ```
