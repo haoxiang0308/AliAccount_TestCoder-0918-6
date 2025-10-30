@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided changes. The added file 'WelcomeComponent.jsx' is a source code file that should be tracked in version control.
+Nothing should be ignored in this case, as only a Python source file (`linear_regression_model.py`) was added without any build artifacts, dependencies, or temporary files.
