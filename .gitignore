@@ -1,16 +1,18 @@
-```
-# Dependencies
-node_modules/
+```yaml
+# Configuration files
+*.yml
+*.yaml
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Editor
+# Editors
 .vscode/
 .idea/
 
@@ -20,33 +22,42 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
+env/
 venv/
 .venv/
-env/
-ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.mypy_cache/
 
-# Build artifacts
-dist/
-build/
+# Compiled and build artifacts
 *.o
 *.obj
+*.out
+*.exe
+*.dll
 *.so
 *.a
-*.dll
-*.exe
-*.out
+*.class
 
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Dependencies
+node_modules/
+julia-*/
+zig*/
+target/
+.gradle/
+dist/
+build/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System
+# System files
 .DS_Store
 Thumbs.db
 
@@ -74,79 +85,8 @@ Thumbs.db
 *.tar.xz
 *.tar.zst
 
-# MyPy
-.mypy_cache/
-
-# PyTest
-.pytest_cache/
-
-# Gradle
-.gradle/
-
-# Target
-target/
-
-# Julia
-julia-*/
-
-# Zig
-zig*/
-
-# Rust
-target/
-
-# Go
-*.a
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.log
-hs_err_pid*
-
-# C/C++
-*.i
-*.ii
-*.s
-*.mod
-*.s~
-*.so
-
-# Node
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Bower
-bower_components/
-
-# Composer
-vendor/
-
-# Webpack
-webpack-stats.json
-
-# SASS
-.sass-cache/
-
-# Code coverage
-*.lcov
-
-# Database
-*.db
-*.db-journal
-
-# Testing
-.cover
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+*.coverage
 ```
