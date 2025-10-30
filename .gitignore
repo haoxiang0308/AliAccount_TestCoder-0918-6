@@ -1,17 +1,21 @@
 ```
-# Elixir compiled files
-*.beam
-
-# Temporary compilation files
-*.ex~
-
-# Elixir specific directories
-_deps/
-_build/
-cover/
-erl_crash.dump
-
-# Mix artifacts
-*.ez
-ebin/
+# Thrift generated files
+gen-*/
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.go
+*.thrift.d
+*.thrift.st
+*.thrift.csharp
+*.thrift.ocoa
+*.thrift.rs
+*.thrift.ts
 ```
