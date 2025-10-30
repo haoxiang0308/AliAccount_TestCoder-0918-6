@@ -1,4 +1,5 @@
-```
-# Configuration files
-*.xml
+(load_and_summary.R is a source file, so no .gitignore rules needed)
+
+```gitignore
+
 ```
