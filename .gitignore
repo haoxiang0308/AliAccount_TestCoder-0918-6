@@ -1,1 +1,32 @@
-Nothing should be ignored in this case. The added files are Java source code files (.java) which are source files that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.cr~
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+.crystal/
+.sass-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Crystal specific
+.crystal/
+```

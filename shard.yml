@@ -1,0 +1,12 @@
+name: crystal-shard-example
+version: 0.1.0
+
+dependencies:
+  # Example dependency - you can add any Crystal shards here
+  # some_dependency:
+  #   github: user/repo
+  #   version: ~> x.x.x
+
+targets:
+  crystal_program:
+    main: src/main.cr
