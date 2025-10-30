@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+// 定义状态码枚举
+enum StatusCode {
+  // 成功状态
+  SUCCESS = 0;
+  
+  // 客户端错误
+  BAD_REQUEST = 400;
+  UNAUTHORIZED = 401;
+  FORBIDDEN = 403;
+  NOT_FOUND = 404;
+  CONFLICT = 409;
+  UNPROCESSABLE_ENTITY = 422;
+  
+  // 服务器错误
+  INTERNAL_ERROR = 500;
+  NOT_IMPLEMENTED = 501;
+  BAD_GATEWAY = 502;
+  SERVICE_UNAVAILABLE = 503;
+  GATEWAY_TIMEOUT = 504;
+}
