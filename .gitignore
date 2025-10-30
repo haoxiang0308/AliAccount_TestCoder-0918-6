@@ -1,6 +1,1 @@
-```
-# GraphQL files - assuming these are source files, not generated
-# If these are generated files, uncomment the following lines:
-# *.graphql
-# !*.graphql  # Keep if you want to track .graphql files
-```
+Nothing to output - the change list contains only a source code file (.swift) and no build artifacts, dependencies, or temp files that need to be ignored.
