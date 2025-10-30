@@ -1,9 +1,1 @@
-```
-# Executables
-max_finder
-
-# Temporary output files
-*.txt
-!*.txt
-output_*.txt
-```
+Nothing needs to be added to .gitignore since only a source file (hello_world.html) was added and there are no build artifacts, dependencies, or temporary files in the changes.
