@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `quadratic_solver_12345.jl` is a source code file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The added files (ArmazenarDadosArray.bas, README.md, exemplo_dados.csv) are source code, documentation, and data files that should be tracked in version control.
