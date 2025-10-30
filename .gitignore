@@ -1,21 +1,30 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.cr
 
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# Temporary files
-*.tmp
-
-# Package lock file
-package-lock.json
-
-# Temporary filename
-temp_filename.txt
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
