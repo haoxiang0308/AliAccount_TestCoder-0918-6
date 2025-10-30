@@ -1,8 +1,1 @@
-```
-# VBA files are source code - don't ignore them
-# format_excel_macro.vba
-# sawhdcleyp.vba
-
-# No build artifacts, dependencies, or temp files detected in changes
-# Only VBA source files were added
-```
+Nothing to output - the change list contains only a source code file (.nim) which should not be ignored.
