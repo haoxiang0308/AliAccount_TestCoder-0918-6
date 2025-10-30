@@ -1,17 +1,21 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Dependencies
+node_modules/
 
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Package lock file
+package-lock.json
+
+# Temporary filename
+temp_filename.txt
 ```
