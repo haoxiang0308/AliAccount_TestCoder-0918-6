@@ -1,0 +1,8 @@
+root         1  0.0  0.6   6016  3664 ?        Ss+  06:29   0:00 sudo python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root         2  0.0  0.0   6016   384 pts/0    Ss   06:29   0:00 sudo python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root         3 11.4 58.2 749812 318564 pts/0   Sl+  06:29   0:05 python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root        28  0.2  0.7   6236  3996 ?        Ss   06:29   0:00 /usr/bin/tmux new-session -P -F#{session_id} -sopenhands-qwencoder-5fcb77af-1e89-4009-ab3f-22b873562302 -d -c /workspace -x 1000 -y 1000
+root        37  0.0  0.6   4612  3748 pts/2    Ss   06:29   0:00 /bin/bash
+root       248  0.0  0.5   4348  3028 pts/2    S+   06:30   0:00 /bin/bash /workspace/list_services.sh
+root       253  0.0  0.7   8532  4204 pts/2    R+   06:30   0:00 ps aux --no-headers
+root       255  0.0  0.0   4348   272 pts/2    S+   06:30   0:00 /bin/bash /workspace/list_services.sh
