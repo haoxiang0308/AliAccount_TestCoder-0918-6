@@ -1,12 +1,18 @@
 ```
-# Temporary files
-*.tmp
+# Compiled and build artifacts
+*.pl~
 
-# Environment files
+# Logs and temp files
+*.tmp
+*.swp
+*.log
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# JSON response files (likely temporary)
-api_response_*.json
+# Editors
+.vscode/
+.idea/
 ```
