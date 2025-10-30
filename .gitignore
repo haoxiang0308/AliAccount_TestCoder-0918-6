@@ -1,1 +1,4 @@
-Nothing to ignore - the added file MyToken.sol is a source code file that should be tracked in version control.
+```
+__pycache__/
+*.pyc
+```
