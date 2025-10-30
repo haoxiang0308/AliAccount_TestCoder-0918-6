@@ -1,3 +1,6 @@
-(date-format.pipe.ts is a source code file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-(empty - output nothing)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+hello_asm_program
+```
