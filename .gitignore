@@ -1,15 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added files are Python source files (.py) which should not be ignored.
