@@ -1,7 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array
-```
+(user_data_manager.py is a source file, no build artifacts, dependencies, or temp files in the changes)
