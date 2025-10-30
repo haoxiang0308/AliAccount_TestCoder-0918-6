@@ -1,0 +1,4 @@
+Exceção capturada: ArithmeticException
+Mensagem: / by zero
+StackTrace:
+ExceptionToFile.main(ExceptionToFile.java:9)
