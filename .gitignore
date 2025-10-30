@@ -1,30 +1,31 @@
-```
 # Compiled and build artifacts
-*.fsx
-*.fsi
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
 *.exe
 *.dll
 *.so
-*.o
-*.obj
+*.a
 *.out
-*.pyc
-*.class
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
 dist/
 build/
+target/
+# Dependencies
+.venv/
+venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
+.coverage
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+coverage/
+htmlcov/
 # Environment
 .env
 .env.local
@@ -32,13 +33,11 @@ build/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 # System files
 .DS_Store
 Thumbs.db
-# Coverage
-coverage/
-htmlcov/
-.coverage
 # Compressed files
 *.zip
 *.gz
@@ -62,4 +61,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
