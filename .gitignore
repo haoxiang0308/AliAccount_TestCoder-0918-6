@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added file 'queue_manager.cr' is a source code file (Crystal language) and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Configuration and source files only - no build artifacts, dependencies, or temp files to ignore
+```
