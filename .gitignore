@@ -1,4 +1,1 @@
-```
-# Script backup files
-*.sh
-```
+Nothing should be ignored in this case, as only a single Python source file (`flask_app_0qtlvbl1.py`) was added without any build artifacts, dependencies, or temporary files.
