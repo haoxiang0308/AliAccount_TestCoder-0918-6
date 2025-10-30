@@ -1,34 +1,9 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.css.gz
-*.css.br
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Dependencies
-node_modules/
-vendor/
-dist/
-build/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration files (if they contain sensitive data)
+*.ini
 ```
