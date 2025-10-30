@@ -1,4 +1,1 @@
-```
-# SQL dump files
-*.sql
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is a Puppet manifest file (.pp), which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
