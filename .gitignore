@@ -1,7 +1,38 @@
-```
+```ruby
 # Compiled and build artifacts
-*.asm
 *.o
 *.obj
+*.so
+*.a
+*.dll
+*.exe
 *.out
+
+# Dependencies
+vendor/bundle/
+.bundle/
+*.gem
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ruby specific
+*.gem
+.bundle
+vendor/bundle/
+.ruby-version
 ```
