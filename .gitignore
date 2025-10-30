@@ -1,1 +1,49 @@
-Nothing should be ignored based on the provided file changes. The list contains only a JavaScript source file (fibonacci_47885.js), which is a regular source code file that should be tracked in version control. There are no build artifacts, dependencies, temporary files, or other items that need to be ignored.
+```
+# Compiled and build artifacts
+*.pp
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+```
