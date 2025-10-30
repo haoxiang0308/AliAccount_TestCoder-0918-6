@@ -1,4 +1,4 @@
 ```
-# CI/CD
-test-workflow-*.yml
+# Generated from file changes
+*.thrift
 ```
