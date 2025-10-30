@@ -1,17 +1,15 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-# Dependencies
-deps/
-_build/
-# Logs and temp files
+# LaTeX auxiliary files
+*.aux
 *.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
