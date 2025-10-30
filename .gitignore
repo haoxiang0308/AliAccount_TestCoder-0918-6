@@ -1,35 +1,3 @@
-```
-# Compiled files
-*.class
+(memory_check.sh and save_random_memory_check.sh are shell script files, which are source code files that should not be ignored according to rule 7)
 
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-```
+# No files to ignore - these are source code files that should be tracked
