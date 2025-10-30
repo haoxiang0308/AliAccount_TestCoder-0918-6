@@ -1,1 +1,25 @@
-Nothing to output - the change list contains only a source file (.py) with no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+julia-*/
+.julia/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.jl_ls/
+```
+
+Wait, let me reconsider. The only file added is `quadratic_solver.jl` which is a source file. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
+
+```
+
+```
