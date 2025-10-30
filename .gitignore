@@ -1,3 +1,46 @@
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+target/
+
+# Dependencies
+Cargo.lock
+vendor/
+.cargo/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/*.rs.bk
 ```
-# SQL query files are source code - no need to ignore
+
+Wait, let me reconsider this. The only file added is `ownership_demo_12345.rs`, which is a Rust source file. There are no build artifacts, dependencies, or temporary files in the change list that need to be ignored.
+
+```rust
+
 ```
