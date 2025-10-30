@@ -1,36 +1,93 @@
-```rust
-# Compiled and build artifacts
+```csharp
+# Unity/Mono generated files
+*.meta
+*.unity
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.suo
+*.csproj
+*.csproj.user
+*.csproj.userprefs
+*.usermeta
+*.prefab
+*.prefab.meta
+*.asset
+*.asset.meta
+*.mat
+*.mat.meta
+*.anim
+*.anim.meta
+*.controller
+*.controller.meta
+*.fbx
+*.fbx.meta
+*.png.meta
+*.jpg.meta
+*.jpeg.meta
+*.bmp.meta
+*.gif.meta
+*.tga.meta
+*.tiff.meta
+*.psd.meta
+*.wav.meta
+*.mp3.meta
+*.ogg.meta
+*.aiff.meta
+*. prefab
+*.unity
+*.asset
+*.mat
+*.anim
+*.controller
+*.fbx
+
+# Build results
+Build/
+build/
+Builds/
+Temp/
+temp/
+Library/
+library/
+obj/
+Obj/
+Logs/
+logs/
+MemoryCaptures/
+memorycaptures/
+UserSettings/
+usersettings/
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# Rider
+.idea/
+
+# Compiled source
 *.o
 *.obj
 *.exe
 *.dll
 *.so
-*.a
-*.out
-target/
+*.dylib
 
-# Dependencies
-Cargo.lock
-**/target/
-**/Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Packages
+*.unitypackage
 
 # Environment
 .env
 .env.local
-*.env.*
+*.env*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Rust-specific
-**/target/
-Cargo.lock
+# Logs
+*.log
 ```
