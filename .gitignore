@@ -1,4 +1,1 @@
-```
-# Generated/backup files
-*_d*.dart
-```
+Nothing to output - the added files (README.md, pubspec.yaml) are source/config files and no build artifacts, dependencies, or temp files are present in the changes.
