@@ -1,37 +1,29 @@
 ```
-# Compiled MATLAB files
-*.mex*
-*.mat
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+*.o
+*.obj
 
-# Python build artifacts
-*.pyc
-__pycache__/
+# Dependencies
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution artifacts
-dist/
-build/
-target/
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
+# Environment
+.env
+.env.local
+*.env.*
 ```
