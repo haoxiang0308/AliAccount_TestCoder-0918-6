@@ -1,4 +1,20 @@
 ```
+# Temporary Docker files
+Dockerfile_*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
 # Dependencies
 node_modules/
 .venv/
@@ -6,54 +22,9 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-pip-log.txt
-pipenv.lock
-.tox/
 
 # Build artifacts
 dist/
 build/
-*.egg-info/
-*.so
-*.pyd
-*.pyc
-*.pyo
-*.py.class
-
-# Logs
-*.log
-logs/
-
-# Environment
-.env
-.env.local
-.env.*
-.env~*
-.envrc
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System
-.DS_Store
-Thumbs.db
-*.tmp
-*.temp
-*.bak
-*.backup
-
-# Docker
-.dockerenv
-!Dockerfile*
+target/
 ```
