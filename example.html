@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Manipulação de DOM</title>
+</head>
+<body>
+    <h1 id="title">Título Original</h1>
+    <p id="content">Este é o conteúdo original do parágrafo.</p>
+    <button onclick="changeText()">Alterar Texto e Salvar</button>
+
+    <script src="dom_manipulation_script.js"></script>
+    <script>
+        function changeText() {
+            // Exemplo de uso do script
+            const fileName = manipulateDOMAndSave('#title', 'Novo Título Alterado!');
+            manipulateDOMAndSave('#content', 'Este é o novo conteúdo após a alteração.');
+            
+            console.log('Arquivo salvo com nome:', fileName);
+        }
+    </script>
+</body>
+</html>
