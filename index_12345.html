@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página HTML5 com Elementos Semânticos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        nav {
+            background-color: #444;
+            padding: 0.5rem;
+        }
+        
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 1rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        main {
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        section {
+            margin-bottom: 2rem;
+        }
+        
+        article {
+            background-color: #f4f4f4;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+        }
+        
+        aside {
+            background-color: #e4e4e4;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Site com Elementos Semânticos</h1>
+        <p>Uma demonstração de HTML5 com elementos semânticos</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section>
+            <h2>Bem-vindo ao Conteúdo Principal</h2>
+            <article>
+                <h3>Artigo 1: Introdução</h3>
+                <p>Este é um exemplo de artigo dentro da seção principal. O elemento article é usado para conteúdo independente que faz sentido por si só.</p>
+            </article>
+            
+            <article>
+                <h3>Artigo 2: Desenvolvimento</h3>
+                <p>Aqui temos outro artigo com informações adicionais. Os elementos semânticos ajudam a estruturar melhor o conteúdo da página.</p>
+            </article>
+        </section>
+        
+        <aside>
+            <h3>Barra Lateral</h3>
+            <p>Este é um conteúdo complementar que está relacionado ao conteúdo principal, mas que pode ser lido independentemente.</p>
+        </aside>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Meu Site. Todos os direitos reservados.</p>
+        <p>Contato: exemplo@email.com</p>
+    </footer>
+</body>
+</html>
