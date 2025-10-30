@@ -1,7 +1,9 @@
 ```
 # Compiled and build artifacts
-*.asm
 *.o
 *.obj
 *.out
+# Executables
+inheritance_example
+xyz789_animal_hierarchy.cpp
 ```
