@@ -1,88 +1,45 @@
 ```
-# Compiled and build artifacts
+# Generated TypeScript build artifacts
+*.tsbuildinfo
 *.js.map
-*.js.flow
-dist/
-build/
-*.min.js
-*.bundle.js
+*.ts.map
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary/backup files
 *.tmp
+*.bak
 *.swp
 
-# Environment
+# Environment and config
 .env
 .env.local
 .env.*
 
-# Editors
+# Logs
+*.log
+
+# Coverage and test reports
+coverage/
+.nyc_output/
+.jest_coverage/
+
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Python (in case of mixed project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.DS_Store
-Thumbs.db
-
-# Node.js (in case of mixed project)
+# Dependencies (if any)
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs (if any)
 dist/
 build/
-.nyc_output
-coverage/
-.nyc_output/
-coverage/
-*.log
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-.env.*
-!npm-debug.log*
-!yarn-debug.log*
-!yarn-error.log*
-.pnp.cjs
-.pnp.loader.mjs
-.next/
-out/
-.nuxt/
-public/
-__pycache__/
-*.pyc
+.out/
+target/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
