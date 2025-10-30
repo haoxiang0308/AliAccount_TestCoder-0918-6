@@ -1,1 +1,18 @@
-Nothing to output - the added file 'LoginForm_3f9a2b.vue' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+_build/
+# Dependencies
+deps/
+_rebar/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
