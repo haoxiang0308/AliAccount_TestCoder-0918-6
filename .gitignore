@@ -1,28 +1,29 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
+# Environment
 .env
 .env.local
+*.env.*
 ```
