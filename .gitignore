@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore based on the provided file changes. The only file added is a README markdown file, which is a source/config file and should not be ignored.
+Nothing should be ignored based on the provided file changes, as only a Python source file (`invertir_lista.py`) was added without any build artifacts, dependencies, or temporary files.
