@@ -1,8 +1,6 @@
 ```
-# Configuration and XML files
-*.xml
-
-# Temporary config files
-app-config.xml
-jWhZrtp9zLjB.xml
+*.tmp
+*.swp
+*.log
+tmp.*/
 ```
