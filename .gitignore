@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (ArmazenarDadosArray.bas, README.md, exemplo_dados.csv) are source code, documentation, and data files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.ex
+```
