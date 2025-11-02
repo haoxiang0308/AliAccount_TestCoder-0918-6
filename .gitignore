@@ -1,50 +1,22 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Puppet related
+*.pp.bak
+*.pp~
+*.rb.bak
+*.rb~
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-target/
-.mypy_cache/
-.pytest_cache/
-*.egg-info/
-dist/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS
+# Common system files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Rust specific
-Cargo.lock
+# Temporary files
+*.tmp
+*~
 ```
+
+Wait, let me reconsider this. The only file added is `apache_setup.pp` which is a Puppet file. There are no build artifacts, dependency directories, or temporary files in the changes. This appears to be just a source configuration file.
+
+(empty)
