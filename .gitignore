@@ -1,18 +1,14 @@
-```rust
+```
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
+*.mod
+*.smod
 *.out
-target/
 
 # Dependencies
-Cargo.lock
-vendor/
-.cargo/
+build/
+dist/
 
 # Logs and temp files
 *.log
@@ -22,25 +18,9 @@ vendor/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Rust-specific
-**/*.rs.bk
-```
-
-Wait, let me reconsider this. The only file added is `ownership_demo_12345.rs`, which is a Rust source file. There are no build artifacts, dependencies, or temporary files in the change list that need to be ignored.
-
-```rust
-
 ```
