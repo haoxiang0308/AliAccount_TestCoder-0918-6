@@ -1,5 +1,15 @@
 ```
-# Configuration files
-app_config_*.xml
-config_*.xml
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
