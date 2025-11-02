@@ -1,43 +1,60 @@
-```
-# Compiled files
-*.class
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+```gitignore
+# Compiled and build artifacts
+*.pyc
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
+*.log
 *.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.whl
+*.tar.gz
 *.zip
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# IDE
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.gz
 *.tar
 *.tgz
