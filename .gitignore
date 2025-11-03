@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes, as only a Python source file (`invertir_lista.py`) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+# Dependencies
+target/
+# Scala specific
+*.tasty
+*.scala_dependencies
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Environment
+.env
+.env.local
+.env.*
+```
