@@ -1,1 +1,4 @@
-Nothing to ignore - the changes only include source code files (.f90) which should not be ignored.
+```
+# SQL dump files
+*.sql
+```
