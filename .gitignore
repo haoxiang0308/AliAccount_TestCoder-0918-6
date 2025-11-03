@@ -1,6 +1,25 @@
 ```
-# JSON files that appear to be temporary/api response files
-*.json
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# But preserve any existing rules
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
