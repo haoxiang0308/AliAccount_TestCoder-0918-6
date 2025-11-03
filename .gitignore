@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `hello_golang_1762092437459036905.go` is a source code file (.go extension) which should not be ignored according to the rules.
+```
+# Configuration files
+*.hcl
+```
