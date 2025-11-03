@@ -1,8 +1,1 @@
-```
-terraform.tfstate
-terraform.tfstate.backup
-.terraform/
-*.tfvars
-*.tfstate
-*.tfstate.*
-```
+Nothing should be ignored based on the provided file changes. The added files (`api_script.py` and `yphofvurck.py`) are Python source code files that should be tracked in version control.
