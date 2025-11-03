@@ -1,0 +1,16 @@
+---
+# Handler Ansible para reiniciar um serviço
+handlers:
+  - name: Reiniciar serviço
+    service:
+      name: httpd
+      state: restarted
+    listen: "reiniciar serviço"
+
+# Exemplo de tarefa que notificaria este handler
+tasks:
+  - name: Exemplo de tarefa que notifica o handler
+    copy:
+      content: "# Configuração de exemplo"
+      dest: /tmp/exemplo.conf
+    notify: "reiniciar serviço"
