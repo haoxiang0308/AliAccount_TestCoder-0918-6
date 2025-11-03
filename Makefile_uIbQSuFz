@@ -1,0 +1,45 @@
+# Makefile com dependências entre alvos
+
+# Variáveis
+CC = gcc
+CFLAGS = -Wall -g
+TARGET = programa
+SOURCES = main.c utils.c
+OBJECTS = $(SOURCES:.c=.o)
+
+# Alvo principal
+$(TARGET): $(OBJECTS)
+	$(CC) $(OBJECTS) -o $(TARGET)
+	@echo "Programa compilado com sucesso!"
+
+# Dependência para main.o - depende de main.c e utils.h
+main.o: main.c utils.h
+	$(CC) $(CFLAGS) -c main.c -o main.o
+
+# Dependência para utils.o - depende de utils.c e utils.h
+utils.o: utils.c utils.h
+	$(CC) $(CFLAGS) -c utils.c -o utils.o
+
+# Alvo para executar o programa
+run: $(TARGET)
+	./$(TARGET)
+
+# Alvo para limpar arquivos objeto e executável
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+	@echo "Arquivos limpos!"
+
+# Alvo para criar diretório de saída se necessário
+build_dir:
+	@mkdir -p build
+
+# Exemplo de alvo com múltiplas dependências
+all: build_dir $(TARGET)
+	@echo "Todos os alvos concluídos!"
+
+# Alvo de teste
+test: $(TARGET)
+	@echo "Executando testes..."
+	# Aqui você poderia adicionar comandos de teste
+
+.PHONY: clean run all test build_dir

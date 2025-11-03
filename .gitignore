@@ -1,27 +1,24 @@
 ```
 # Compiled and build artifacts
-*.ex
-*.pyc
-*.class
 *.o
 *.obj
 *.out
-*.exe
-*.dll
-*.so
 *.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
 .gradle/
-.mypy_cache/
-.pytest_cache/
 
 # Logs and temp files
 *.log
