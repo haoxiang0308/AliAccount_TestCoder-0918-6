@@ -1,88 +1,52 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.mltbx/
+# MATLAB cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/modules/
-.DS_Store
 *.swp
 *.swo
-*~
-.project
-.pydevproject
-.vscode/
-.idea/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
 
-# Distribution / packaging
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/modules/
-.DS_Store
-*.swp
-*.swo
-*~
-.project
-.pydevproject
-.vscode/
-.idea/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
+# Distribution and build
 dist/
 build/
-*.egg
-*.egg-info/
-.eggs/
-eggs/
-parts/
-var/
-sdist/
-develop-eggs/
-.installed.cfg
+target/
+bin/
 lib/
-lib64/
+
+# Cache
+.cache/
+*.cache
+
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
 ```
