@@ -1,6 +1,1 @@
-```
-*.tmp
-*.swp
-*.log
-tmp.*/
-```
+Nothing should be ignored in this case, as only a source code file (.go) was added without any build artifacts, dependencies, or temporary files.
