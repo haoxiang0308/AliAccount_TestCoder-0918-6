@@ -1,1 +1,19 @@
-Nothing should be ignored since the added files are all source code files (.adb and .ads files are Ada source files) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Temporary files
+*.tmp
+*.temp
+
+# Editor/IDE files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
