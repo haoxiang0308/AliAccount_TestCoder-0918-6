@@ -1,4 +1,44 @@
-```toml
-# Configuration files
-*.toml
+```ruby
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.so
+*.a
+*.dll
+*.exe
+
+# Dependencies
+vendor/bundle/
+.bundle/
+*.gem
+*.rbc
+**/.rbenv-*
+**/JRuby-*
+**/jruby-*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+*.cov
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
