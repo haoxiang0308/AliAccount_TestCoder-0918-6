@@ -1,17 +1,21 @@
 ```
-# Elixir compiled files
-*.beam
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
-# Temporary compilation files
-*.ex~
+# Logs
+*.log
 
-# Elixir specific directories
-_deps/
-_build/
-cover/
-erl_crash.dump
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Mix artifacts
-*.ez
-ebin/
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Build artifacts
+Jenkinsfile_*
 ```
