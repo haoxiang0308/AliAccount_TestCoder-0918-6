@@ -1,1 +1,29 @@
-Nothing needs to be added to .gitignore based on the provided file changes. The only file added is a README markdown file, which is a source/config file and should not be ignored.
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+target/
+```
