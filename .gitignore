@@ -1,4 +1,10 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# The added product_schema.graphql should be tracked
+# Temporary files
+*.tmp
+*.temp
+*.tex.aux
+*.tex.log
+*.tex.fls
+*.tex.flc
+*.out
 ```
