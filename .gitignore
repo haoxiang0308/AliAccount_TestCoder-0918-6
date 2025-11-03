@@ -1,50 +1,45 @@
 ```
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Temporary files
+*.tmp
+tmp.*
 
-# Environment
-.env
-.env.local
-*.env.*
+# Perl-specific
+*.pl~
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
+# Editor/IDE files
 *.swp
 *.swo
-
-# Build artifacts
-dist/
-build/
-*.out
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
 .DS_Store
 Thumbs.db
 
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
