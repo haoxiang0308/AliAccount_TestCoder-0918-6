@@ -1,4 +1,29 @@
 ```
-# SQL query files - assuming these are source files, not build artifacts
-# No additional ignores needed as these appear to be source files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.nims
+nimcache/
+dist/
+build/
+target/
+
+# Dependencies
+.nimble/
+nimbledeps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
