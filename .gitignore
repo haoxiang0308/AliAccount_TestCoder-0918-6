@@ -1,1 +1,3 @@
-Nothing should be ignored since the added files are both Python source files (.py) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+*.json
+```
