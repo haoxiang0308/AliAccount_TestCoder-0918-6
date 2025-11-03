@@ -1,1 +1,21 @@
-Nothing should be ignored based on the provided file changes. The added files (`api_script.py` and `yphofvurck.py`) are Python source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+build/
+# Dependencies
+.gradle/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
+```
