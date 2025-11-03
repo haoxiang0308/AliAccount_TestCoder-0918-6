@@ -1,14 +1,5 @@
-```
-# Compiled and build artifacts
-*.beam
-ebin/
-# Dependencies
-lib/*/ebin/
-# Archives
-*.zip
-# System files
-.DS_Store
-Thumbs.db
-# Logs
-*.log
+```yaml
+# Configuration files
+*.yml
+*.yaml
 ```
