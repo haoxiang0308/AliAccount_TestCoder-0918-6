@@ -1,5 +1,1 @@
-```
-# Temporary/Generated shell scripts
-*_check_*.sh
-save_random_*.sh
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The added files (README.md and list_running_services.ps1) are source/config files that should not be ignored.
