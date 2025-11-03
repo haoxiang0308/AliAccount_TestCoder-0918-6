@@ -1,6 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-hello_asm_program
+# GraphQL files
+*.graphql
+
+# Schema files
+schema.graphql
 ```
