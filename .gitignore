@@ -1,4 +1,22 @@
 ```
-# Logs
+# Compiled and build artifacts
+*.class
+*.groovy.class
+
+# Dependencies
+.gradle/
+build/
+
+# Logs and temp files
 *.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
