@@ -1,22 +1,4 @@
 ```
-# VBA/Basic files
-*.bas
-
-# Compiled VBA files
-*.frm
-*.frx
-*.ctl
-*.vbp
-*.vbw
-*.scc
-
-# Backup files
-*.bak
-*~
-```
-
-Wait, I need to reconsider. The .bas files are source code files, not build artifacts or temporary files. According to rule #7, I should not ignore source code files unless they are clearly generated or sensitive. Since .bas files are VBA source code files, they should not be in .gitignore.
-
-```
-
+# Docker related
+docker-compose-*.yml
 ```
