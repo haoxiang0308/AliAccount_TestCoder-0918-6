@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.toml
-```
+Nothing to ignore - the added file 'crystal_queue.cr' is a source code file (.cr extension indicates Crystal language source code) and no build artifacts, dependencies, or temporary files are present in the changes.
