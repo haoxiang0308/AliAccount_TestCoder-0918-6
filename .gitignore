@@ -1,7 +1,43 @@
 ```
 # Compiled and build artifacts
-*.asm
+*.beam
 *.o
 *.obj
+*.so
+*.a
+*.dll
+*.exe
 *.out
+
+# Dependencies
+ebin/
+deps/
+_build/
+_rebar/
+_rebar3/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
