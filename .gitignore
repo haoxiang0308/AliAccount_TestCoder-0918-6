@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script file, which is source code that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+Nothing to output - the added file 'user-profile.component.ts' is a source code file and should not be ignored. The change list contains only a source file with no build artifacts, dependencies, or temporary files that would require .gitignore entries.
