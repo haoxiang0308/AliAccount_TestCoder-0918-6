@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since only a source file (hello_world.html) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+Nothing should be ignored based on the provided file changes. The added files are a Python script and a TOML configuration file, which are source/config files that should be tracked in version control.
