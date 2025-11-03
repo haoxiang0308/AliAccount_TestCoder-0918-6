@@ -1,56 +1,5 @@
-```yaml
-# Deployment and build artifacts
-*.yaml
-*.yml
+(person.rb is a source file, so no ignores needed)
 
-# Kubernetes/Deployment files (if generated)
-*.yaml.swp
-*.yml.swp
+```ruby
 
-# Backup files
-*~
-*.bak
-*.backup
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
