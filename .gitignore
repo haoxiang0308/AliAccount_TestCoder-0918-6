@@ -1,5 +1,3 @@
-```
-# Generated from Thrift files
-*.thrift~
-*.thrift.bak
-```
+(date-format.pipe.ts is a source file, so no .gitignore content is needed)
+
+(empty - output nothing)
