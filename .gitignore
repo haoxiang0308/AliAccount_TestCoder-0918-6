@@ -1,4 +1,14 @@
 ```
-# Test files
-*.test.js
+# Protobuf generated files
+*.pb.go
+*.pb.java
+*.pb.py
+*.pb.rb
+*.pb.php
+*.pb.ts
+*.pb.js
+*.pb.csharp
+*.pb.dart
+*.pb.lua
+gen/
 ```
