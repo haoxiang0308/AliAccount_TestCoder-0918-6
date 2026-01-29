@@ -1,0 +1,9 @@
+---
+- name: Restart a service
+  hosts: all
+  become: true
+  tasks:
+    - name: Restart the service
+      service:
+        name: "{{ service_name | default('nginx') }}"
+        state: restarted
