@@ -1,38 +1,36 @@
 ```
-# Compiled and build artifacts
-*.pyc
+# Configuration files
+*.env
+*.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+.venv/
+venv/
 __pycache__/
-*.o
-*.obj
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
+julia-*/
+
+# Build artifacts
 dist/
 build/
 target/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-.julia/
-.zig-cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
 
