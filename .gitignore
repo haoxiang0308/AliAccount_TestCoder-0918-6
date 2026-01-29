@@ -1,1 +1,42 @@
-**/qngsvzbw.xml
+```yml
+# Ansible related
+*.retry
+*.log
+.vault_pass
+inventory/vagrant-*.ini
+roles/
+.cache/
+.retry/
+
+# Generic
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.log
+*~
+.\#*
+\#*\#
+*.swp
+*.swo
+
+# Environment specific
+.env
+.env.local
+*.env.*
+
+# Backup files
+*.bak
+*.backup
+*.orig
+*.save
+
+# OS generated files
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+Thumbs.db
+```
