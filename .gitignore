@@ -1,31 +1,23 @@
 ```
+# Build artifacts
+dist/
+build/
+*.js
+
 # Dependencies
 node_modules/
 
-# Build artifacts
-*.js
-!*.js
-
-# Package lock
-package-lock.json
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-
-# OS generated
-.DS_Store
-Thumbs.db
 ```
