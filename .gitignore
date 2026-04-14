@@ -1,4 +1,4 @@
 ```
-# Build system
-Makefile.random_2026
+# Temporary Docker Compose files
+docker-compose-*.yml
 ```
