@@ -1,31 +1,3 @@
-```
-# Dependencies
-node_modules/
+(product_interface_29f467f7fde5194b.ts is a source code file, so it should not be added to .gitignore)
 
-# Build artifacts
-*.js
-!*.js
-
-# Package lock
-package-lock.json
-
-# Environment
-.env
-.env.local
-.env.
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Editor/IDE
-.vscode/
-.idea/
-
-# OS generated
-.DS_Store
-Thumbs.db
-```
+Nothing to output.
