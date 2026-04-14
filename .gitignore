@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes. The added files (`lambda_function_success.py` and `szlcdgj4ti.py`) are Python source code files, which should be tracked in version control.
+```
+# Compiled beam files
+*.beam
+
+# Erlang-specific build artifacts
+ebin/
+erl_crash.dump
+
+# Dependencies
+rebar3/
+_rebuild/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+```
