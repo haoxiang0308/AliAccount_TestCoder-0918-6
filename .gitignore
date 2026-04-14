@@ -1,1 +1,18 @@
-Nothing needs to be added to .gitignore since the changes only include PHP source files (.php) which are not build artifacts, dependencies, or temporary files.
+```
+# Web artifacts
+*.html
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+```
