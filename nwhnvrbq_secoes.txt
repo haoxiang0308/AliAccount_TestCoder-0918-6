@@ -1,0 +1,53 @@
+============================================================
+DIVISÃO DO DOCUMENTO LaTeX EM SEÇÕES E SUBSEÇÕES
+============================================================
+
+Arquivo original: /workspace/documento_exemplo.tex
+Arquivo de saída: /workspace/nwhnvrbq_secoes.txt
+
+------------------------------------------------------------
+SEÇÕES ENCONTRADAS:
+------------------------------------------------------------
+1. Introdução
+2. Revisão Bibliográfica
+3. Metodologia
+4. Resultados
+5. Conclusão
+
+Total de seções: 5
+
+------------------------------------------------------------
+SUBSEÇÕES ENCONTRADAS:
+------------------------------------------------------------
+1. Objetivos
+2. Estrutura
+3. Trabalhos Anteriores
+4. Lacunas na Literatura
+5. Coleta de Dados
+6. Análise
+7. Resultados Quantitativos
+8. Resultados Qualitativos
+9. Contribuições
+10. Trabalhos Futuros
+
+Total de subseções: 10
+
+============================================================
+ESTRUTURA COMPLETA:
+============================================================
+
+► Introdução
+    └── Objetivos
+    └── Estrutura
+► Revisão Bibliográfica
+    └── Trabalhos Anteriores
+    └── Lacunas na Literatura
+► Metodologia
+    └── Coleta de Dados
+    └── Análise
+► Resultados
+    └── Resultados Quantitativos
+    └── Resultados Qualitativos
+► Conclusão
+    └── Contribuições
+    └── Trabalhos Futuros

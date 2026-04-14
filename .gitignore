@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files (`lambda_function_success.py` and `szlcdgj4ti.py`) are Python source code files, which should be tracked in version control.
+Nothing should be ignored based on the provided file changes, as they only include source files (.py, .tex, .txt) without any build artifacts, dependencies, or temporary files.
